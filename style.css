@@ -819,8 +819,8 @@ footer span:last-child{margin-left:auto}
     margin-bottom:70px;
   }
 
-  .feature-row.reverse .feature-image{order:0}
-  .feature-copy{max-width:650px}
+  .feature-copy{order:1;max-width:650px}
+  .feature-row .feature-image,.feature-row.reverse .feature-image{order:2}
   .library-layout{gap:32px}
 
   .section,.library-section{
