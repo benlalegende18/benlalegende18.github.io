@@ -210,6 +210,36 @@ body.modal-open{overflow:hidden}
 }
 
 .secondary-link:hover{color:var(--cyan)}
+/* Boutons accueil en degrade */
+.hero-actions .btn-telecharger{
+  background:linear-gradient(100deg,#22d3ee,#38bdf8 55%,#60a5fa);
+  box-shadow:0 10px 32px #22d3ee55,0 0 18px #38bdf866;
+}
+.hero-actions .btn-decouvrir,.hero-actions .btn-prochainement{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:13px 19px;
+  border-radius:9px;
+  color:white;
+  font-size:13px;
+  box-shadow:0 10px 32px #00000055;
+  transition:transform .2s,filter .2s,box-shadow .2s;
+}
+.hero-actions .btn-decouvrir{
+  background:linear-gradient(100deg,#1e3a8a,#1d4ed8 55%,#2563eb);
+  box-shadow:0 10px 32px #1d4ed855,0 0 18px #2563eb66;
+}
+.hero-actions .btn-prochainement{
+  background:linear-gradient(100deg,#6d28d9,#9333ea 55%,#c026d3);
+  box-shadow:0 10px 32px #9333ea55,0 0 18px #c026d366;
+}
+.hero-actions .btn-decouvrir:hover,.hero-actions .btn-prochainement:hover{
+  color:white;
+  transform:translateY(-2px);
+  filter:brightness(1.15);
+}
+
 
 .hero-visual{position:relative}
 
