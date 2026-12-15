@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b18">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png?v=3">
+  <link rel="shortcut icon" href="/favicon.ico?v=3">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+  <meta name="description" content="Prochainement sur NEON BAR : les nouveautés de la version 1.0.3, système de mise à jour, température Performance corrigée et aide pour trouver ton SteamID64.">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NEON BAR">
+  <meta property="og:title" content="Prochainement — NEON BAR">
+  <meta property="og:description" content="Les nouveautés de la version 1.0.3 de NEON BAR.">
+  <meta property="og:image" content="https://neonbar.duckdns.org/favicon.png">
+  <meta property="og:url" content="https://neonbar.duckdns.org/prochainement.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Prochainement — NEON BAR">
+  <meta name="twitter:description" content="Les nouveautés de la version 1.0.3 de NEON BAR.">
+  <meta name="twitter:image" content="https://neonbar.duckdns.org/favicon.png">
+  <title>Prochainement — NEON BAR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="NEON BAR, accueil">
+      <img class="brand-logo" src="assets/Neon%20Bar.png" alt="Logo NEON BAR">
+      <span class="brand-name">NEON BAR</span>
+    </a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="index.html#fonctionnalites">Fonctionnalités</a>
+      <a href="index.html#bibliotheque">Bibliothèque</a>
+      <a href="index.html#statistiques">Statistiques</a>
+      <a href="index.html#amis">Amis</a>
+      <a href="index.html#music">Musique</a>
+      <a href="prochainement.html">Prochainement</a>
+      <a href="index.html#telecharger">Télécharger</a>
+      <a href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">Ko-fi</a>
+      <a href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">VERSION 1.0.3 EN PRÉPARATION</p>
+        <h2>Prochainement <span>sur NEON BAR.</span></h2>
+        <p>Voici ce qui arrive dans la prochaine mise à jour.</p>
+      </div>
+
+      <article class="feature-row">
+        <div class="feature-copy">
+          <span class="number">01 / MISES À JOUR</span>
+          <h3>Le système de mise à jour.</h3>
+          <p>Le bouton « Vérifier les mises à jour » dans les Paramètres fonctionne pour de vrai : NEON BAR cherche la dernière version, te la propose et l'installe sans que tu aies à repasser par le site.</p>
+          <p>La version affichée dans les Paramètres sera aussi la vraie version installée.</p>
+        </div>
+      </article>
+
+      <article class="feature-row">
+        <div class="feature-copy">
+          <span class="number">02 / PERFORMANCE</span>
+          <h3>La température corrigée.</h3>
+          <p>La température affichée dans la page Performance est corrigée : elle montrera la vraie température de ta carte graphique.</p>
+        </div>
+      </article>
+
+      <article class="feature-row">
+        <div class="feature-copy">
+          <span class="number">03 / STATISTIQUES STEAM</span>
+          <h3>De l'aide pour trouver ton SteamID64.</h3>
+          <p>Pour connecter tes statistiques Steam, il faut ton identifiant SteamID64, le numéro à 17 chiffres de ton compte. NEON BAR t'aidera à le trouver, étape par étape, directement dans l'application.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <a class="footer-brand" href="index.html">NEON BAR</a>
+    <span>Ton espace gaming</span>
+    <a class="privacy-link" href="privacy.html">Politique de confidentialité</a>
+    <a class="footer-community-link" href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">Ko-fi</a>
+    <a class="footer-community-link" href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">Discord</a>
+    <span>© 2026 NEON BAR</span>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+  </script>
+</body>
+</html>
