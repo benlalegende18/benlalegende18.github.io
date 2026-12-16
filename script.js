@@ -37,8 +37,23 @@ if(input&&box){
  });
  document.addEventListener("click",e=>{if(!e.target.closest(".recherche"))box.hidden=true;});
 }
-const toggle=document.querySelector(".menu-toggle"),nav=document.querySelector(".nav");
-if(toggle&&nav)toggle.addEventListener("click",()=>{const o=nav.classList.toggle("ouvert");toggle.setAttribute("aria-expanded",o);});
+const toggle=document.querySelector(".menu-toggle"),nav=document.querySelector(".nav.main");
+if(toggle&&nav){
+ const fermerMenu=()=>{nav.classList.remove("ouvert");toggle.textContent="☰";toggle.setAttribute("aria-expanded","false");toggle.setAttribute("aria-label","Ouvrir le menu");};
+ toggle.addEventListener("click",e=>{
+  e.stopPropagation();
+  const o=nav.classList.toggle("ouvert");
+  toggle.textContent=o?"✕":"☰";
+  toggle.setAttribute("aria-expanded",String(o));
+  toggle.setAttribute("aria-label",o?"Fermer le menu":"Ouvrir le menu");
+ });
+ nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",fermerMenu));
+ document.addEventListener("click",e=>{
+  if(nav.classList.contains("ouvert")&&!e.target.closest(".nav.main")&&!e.target.closest(".menu-toggle"))fermerMenu();
+ });
+ document.addEventListener("keydown",e=>{if(e.key==="Escape")fermerMenu();});
+ window.addEventListener("resize",()=>{if(window.innerWidth>760)fermerMenu();});
+}
 document.querySelectorAll(".plus-images").forEach(b=>b.addEventListener("click",()=>{
  const g=b.nextElementSibling,open=g.hidden;g.hidden=!open;b.setAttribute("aria-expanded",open);
  b.textContent=open?"Moins d’images":"Plus d’images";
