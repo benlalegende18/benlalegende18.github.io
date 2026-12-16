@@ -1,492 +1,75 @@
-
 <!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080b18">
-
-  <!-- Icônes NEON BAR -->
-  <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png?v=3">
-  <link rel="shortcut icon" href="/favicon.ico?v=3">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
-
-  <meta name="description" content="NEON BAR : performances PC, captures, audio, musique, personnalisation RGB, bibliothèque, statistiques gaming et gestion des amis Steam et Xbox.">
-  <meta name="robots" content="max-image-preview:large">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="NEON BAR">
-  <meta property="og:title" content="NEON BAR — Ton espace gaming">
-  <meta property="og:description" content="NEON BAR : performances PC, captures, audio, musique, personnalisation RGB, bibliothèque, statistiques gaming et gestion des amis Steam et Xbox.">
-  <meta property="og:image" content="https://neonbar.duckdns.org/favicon.png">
-  <meta property="og:url" content="https://neonbar.duckdns.org/">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="NEON BAR — Ton espace gaming">
-  <meta name="twitter:description" content="NEON BAR : performances PC, captures, audio, musique, personnalisation RGB, bibliothèque, statistiques gaming et gestion des amis Steam et Xbox.">
-  <meta name="twitter:image" content="https://neonbar.duckdns.org/favicon.png">
-
-  <!-- Vérification Google Search Console -->
-  <meta name="google-site-verification" content="1P-YRRorHhvXlT-uKTGuO3rsMS6b1P77x34x97AjrHk">
-
-  <title>NEON BAR — Ton espace gaming</title>
-  <link rel="stylesheet" href="style.css?v=2">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "NEON BAR",
-    "alternateName": "NEON BAR — Ton espace gaming",
-    "url": "https://neonbar.duckdns.org/"
-  }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08051a">
+<title>NEON BAR — Ton espace gaming</title>
+<meta name="description" content="NEON BAR : performances PC, captures, audio, musique, personnalisation RGB, bibliothèque, statistiques gaming et amis Steam et Xbox.">
+<meta name="robots" content="max-image-preview:large">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon.png?v=3">
+<link rel="shortcut icon" href="/favicon.ico?v=3">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NEON BAR">
+<meta property="og:title" content="NEON BAR — Ton espace gaming">
+<meta property="og:description" content="NEON BAR : performances PC, captures, audio, musique, personnalisation RGB, bibliothèque, statistiques gaming et amis Steam et Xbox.">
+<meta property="og:image" content="https://neonbar.duckdns.org/favicon.png">
+<meta property="og:url" content="https://neonbar.duckdns.org/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NEON BAR — Ton espace gaming">
+<meta name="twitter:description" content="NEON BAR : performances PC, captures, audio, musique, personnalisation RGB, bibliothèque, statistiques gaming et amis Steam et Xbox.">
+<meta name="twitter:image" content="https://neonbar.duckdns.org/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Exo+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
-
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-
-  <header class="site-header">
-    <a class="brand" href="#accueil" aria-label="NEON BAR, accueil">
-      <img class="brand-logo" src="assets/Neon%20Bar.png" alt="Logo NEON BAR">
-      <span class="brand-name">NEON BAR</span>
-    </a>
-
-    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-
-    <nav class="nav">
-      <a href="#fonctionnalites">Fonctionnalités</a>
-      <a href="#bibliotheque">Bibliothèque</a>
-      <a href="#statistiques">Statistiques</a>
-      <a href="#amis">Amis</a>
-      <a href="#music">Musique</a>
-      <a href="prochainement.html">Prochainement</a>
-      <a href="#telecharger">Télécharger</a>
-      <a href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">Ko-fi</a>
-      <a href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">Discord</a>
-    </nav>
-  </header>
-
-  <main>
-
-    <!-- ACCUEIL -->
-    <section class="hero" id="accueil">
-      <div class="hero-copy">
-        <p class="eyebrow">UN SEUL LOGICIEL. TOUT TON UNIVERS GAMING.</p>
-        <h1>Bienvenue dans<br><span>ton espace gaming.</span></h1>
-        <p class="lead">NEON BAR rassemble les outils essentiels de ton PC et de tes jeux dans une interface unique, pensée pour les joueurs.</p>
-
-        <div class="hero-actions">
-          <a class="primary-link download-trigger btn-telecharger" href="#telecharger" data-open-download>
-            Télécharger NEON BAR <span>↓</span>
-          </a>
-          <a class="secondary-link btn-decouvrir" href="#fonctionnalites">Découvrir les fonctionnalités</a>
-          <a class="secondary-link btn-prochainement" href="prochainement.html">Prochainement sur NEON BAR</a>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <img src="assets/Acceuil_neon_bar.png" alt="Écran d’accueil de NEON BAR">
-        <div class="visual-caption">Une interface personnalisée pour ton setup</div>
-      </div>
-    </section>
-
-    <!-- PRÉSENTATION -->
-    <section class="intro-strip">
-      <div>
-        <strong>8 modules</strong>
-        <span>réunis dans une seule application</span>
-      </div>
-      <div>
-        <strong>PC & jeux</strong>
-        <span>tes outils au même endroit</span>
-      </div>
-      <div>
-        <strong>À ta façon</strong>
-        <span>une interface personnalisable</span>
-      </div>
-    </section>
-
-    <!-- FONCTIONNALITÉS -->
-    <section class="section" id="fonctionnalites">
-      <div class="section-heading">
-        <p class="eyebrow">EXPLORE NEON BAR</p>
-        <h2>Tous tes outils, <span>à portée de main.</span></h2>
-        <p>Surveille ton ordinateur, capture tes moments de jeu et personnalise ton environnement.</p>
-      </div>
-
-      <!-- 01 PERFORMANCE -->
-      <article class="feature-row">
-        <div class="feature-image">
-          <img src="assets/Performance_neon_bar_v2.png" alt="Module Performance affichant CPU, RAM, GPU, température et réseau">
-        </div>
-        <div class="feature-copy">
-          <span class="number">01 / PERFORMANCE</span>
-          <h3>Garde un œil sur ton PC.</h3>
-          <p>NEON BAR lit directement les capteurs de ton PC : pourcentage du processeur, de la RAM et des cartes graphiques Intel et NVIDIA, mémoire et température de la carte NVIDIA, vitesse du réseau.</p>
-          <p>Les graphiques bougent en temps réel. Si un jeu rame, tu vois quelle pièce est à fond et pourquoi.</p>
-        </div>
-      </article>
-
-      <!-- 02 CAPTURE -->
-      <article class="feature-row reverse">
-        <div class="feature-image">
-          <img src="assets/capture.png" alt="Module Capture avec sélection de fenêtre, capture photo et enregistrement vidéo">
-        </div>
-        <div class="feature-copy">
-          <span class="number">02 / CAPTURE</span>
-          <h3>Garde tes meilleurs moments.</h3>
-          <p>Photo d’écran ou vidéo de ta partie, en plein écran ou sur une seule fenêtre. Dans les Paramètres, tu choisis d’enregistrer ta voix, le son du jeu, ou les deux.</p>
-          <p>Tout est rangé dans la galerie intégrée, prêt à être revu ou partagé.</p>
-        </div>
-      </article>
-
-      <!-- 03 AUDIO -->
-      <article class="feature-row">
-        <div class="feature-image">
-          <img src="assets/audio.png" alt="Module Audio avec volume, périphériques d’entrée et de sortie et visualiseur sonore">
-        </div>
-        <div class="feature-copy">
-          <span class="number">03 / AUDIO</span>
-          <h3>Maîtrise ton environnement sonore.</h3>
-          <p>Volume, casque, enceintes et micro se règlent ici, sans ouvrir les paramètres Windows.</p>
-          <p>Les niveaux de ton micro et de la sortie audio s’affichent en direct : avant une partie en vocal, tu sais si on t’entendra bien.</p>
-        </div>
-      </article>
-
-      <!-- 04 RGB -->
-      <article class="feature-row reverse">
-        <div class="feature-image">
-          <img src="assets/rgb-control.png" alt="Module RGB Control avec curseurs rouge, vert et bleu et profils prédéfinis">
-        </div>
-        <div class="feature-copy">
-          <span class="number">04 / RGB CONTROL</span>
-          <h3>Crée les couleurs qui te ressemblent.</h3>
-          <p>Trois curseurs, rouge, vert et bleu, pour fabriquer ta couleur exacte, ou des profils déjà prêts en un clic.</p>
-          <p>Tes couleurs favorites s’enregistrent pour personnaliser l’ambiance de NEON BAR.</p>
-        </div>
-      </article>
-
-      <!-- 05 BIBLIOTHÈQUE -->
-      <article class="feature-row">
-        <div class="feature-image">
-          <img src="assets/Biblioth%C3%A8que_neon_bar_v2.png" alt="Bibliothèque de jeux NEON BAR">
-        </div>
-        <div class="feature-copy">
-          <span class="number">05 / BIBLIOTHÈQUE</span>
-          <h3>Tous tes jeux au même endroit.</h3>
-          <p>Tes jeux Steam, Xbox et Epic Games sont détectés automatiquement, et tu ajoutes les autres en choisissant leur fichier. Grâce à l’API SteamGridDB, l’image de chaque jeu se télécharge toute seule : tu colles ta clé gratuite une fois, elle reste enregistrée en sécurité sur ton PC.</p>
-          <p>Un clic sur <strong>Jouer</strong> lance le jeu.</p>
-          <p class="note">Retirer un jeu de la liste ne le désinstalle pas.</p>
-        </div>
-      </article>
-    </section>
-
-    <!-- STATISTIQUES -->
-    <section class="section stats-section" id="statistiques">
-      <div class="section-heading">
-        <p class="eyebrow">SUIVI DE TA PROGRESSION</p>
-        <h2>Les statistiques <span>de tes jeux.</span></h2>
-        <p>NEON BAR se connecte à tes comptes grâce aux API officielles : la clé Steam Web API et ton identifiant SteamID64 pour Steam, une clé API pour Xbox. Tu ne donnes jamais ton mot de passe, et tes clés sont gardées dans le coffre sécurisé de Windows. Tu vois ton temps de jeu total, tes succès débloqués et ceux qui te restent, jeu par jeu. L’intégration Epic Games arrive dans une prochaine version.</p>
-      </div>
-
-      <!-- STEAM -->
-      <div class="platform-block">
-        <div class="platform-title">
-          <span class="platform-icon steam">S</span>
-          <div>
-            <h3>Steam</h3>
-            <p>Vue d’ensemble et suivi des succès</p>
-          </div>
-        </div>
-
-        <div class="stats-images">
-          <figure>
-            <img src="assets/Steam_global_v2.png" alt="Statistiques Steam : connexion, nombre de jeux, temps de jeu et résumé des succès">
-            <figcaption>Vue d’ensemble Steam</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/steam-succes.png" alt="Détail des succès Steam débloqués et non débloqués pour un jeu">
-            <figcaption>Détail des succès Steam</figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <!-- XBOX -->
-      <div class="platform-block">
-        <div class="platform-title">
-          <span class="platform-icon xbox">X</span>
-          <div>
-            <h3>Xbox</h3>
-            <p>Profil, résumé gaming et succès</p>
-          </div>
-        </div>
-
-        <div class="stats-images">
-          <figure>
-            <img src="assets/xbox-global.png" alt="Statistiques Xbox : profil, gamerscore et résumé gaming">
-            <figcaption>Vue d’ensemble Xbox</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/xbox-succes.png" alt="Détail des succès Xbox d’un jeu">
-            <figcaption>Détail des succès Xbox</figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <!-- EPIC GAMES -->
-      <div class="platform-block epic-block">
-        <div class="platform-title">
-          <span class="platform-icon epic">E</span>
-          <div>
-            <h3>Epic Games</h3>
-            <p>Une intégration prévue dans une prochaine évolution</p>
-          </div>
-        </div>
-        <p class="coming-soon">À venir prochainement</p>
-      </div>
-    </section>
-
-    <!-- AMIS STEAM ET XBOX -->
-    <section class="section friends-section" id="amis">
-      <div class="section-heading">
-        <p class="eyebrow">TON RÉSEAU GAMING</p>
-        <h2>Retrouve tes <span>amis.</span></h2>
-        <p>Garde un œil sur tes amis et leur activité depuis tes différentes plateformes gaming.</p>
-      </div>
-
-      <!-- AMIS STEAM -->
-      <div class="platform-block">
-        <div class="platform-title">
-          <span class="platform-icon steam">S</span>
-          <div>
-            <h3>Steam</h3>
-            <p>Liste d'amis et suivi de leur activité</p>
-          </div>
-        </div>
-
-        <div class="library-layout">
-          <div class="library-copy">
-            <span class="number">06 / AMIS STEAM</span>
-            <h3>Retrouve tes amis Steam.</h3>
-            <p>Avec la même connexion Steam, ta liste d'amis s'affiche dans NEON BAR : tu vois qui est en ligne, sans ouvrir Steam.</p>
-          </div>
-
-          <div class="library-image">
-            <img src="assets/Steam_ami_neon_bar.png" alt="Fonctionnalité Amis Steam de NEON BAR">
-          </div>
-        </div>
-      </div>
-
-      <!-- AMIS XBOX -->
-      <div class="platform-block">
-        <div class="platform-title">
-          <span class="platform-icon xbox">X</span>
-          <div>
-            <h3>Xbox</h3>
-            <p>Amis, présence et dernière activité</p>
-          </div>
-        </div>
-
-        <div class="library-layout">
-          <div class="library-copy">
-            <span class="number">07 / AMIS XBOX</span>
-            <h3>Suis l'activité de tes amis Xbox.</h3>
-            <p>Côté Xbox, tu suis la présence de tes amis et leur dernière activité. Steam et Xbox sont réunis au même endroit, fini les allers-retours entre applications.</p>
-          </div>
-
-          <div class="library-image">
-            <img src="assets/ami_xbox_neon_bar.png" alt="Fonctionnalité Amis Xbox de NEON BAR">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- MUSIQUE : JUSTE APRÈS LES AMIS -->
-    <section class="section music-section" id="music">
-      <div class="section-heading">
-        <p class="eyebrow">TON UNIVERS MUSICAL</p>
-        <h2>Toute ta musique, <span>au même endroit.</span></h2>
-        <p>Retrouve tes plateformes musicales préférées directement dans NEON BAR et passe facilement d'un service à l'autre.</p>
-      </div>
-
-      <!-- PLATEFORMES MUSICALES -->
-      <div class="music-platforms">
-        <div class="music-platform">
-          <span class="music-platform-name">Spotify</span>
-        </div>
-
-        <div class="music-platform">
-          <span class="music-platform-name">Deezer</span>
-        </div>
-
-        <div class="music-platform">
-          <span class="music-platform-name">YouTube Music</span>
-        </div>
-
-        <div class="music-platform">
-          <span class="music-platform-name">Apple Music</span>
-        </div>
-      </div>
-
-      <!-- PRÉSENTATION MUSIC -->
-      <div class="library-layout">
-        <div class="library-copy">
-          <span class="number">08 / MUSIC</span>
-          <h3>Ta musique pendant tes sessions gaming.</h3>
-          <p>Spotify, Deezer, YouTube Music et Apple Music sont intégrés à NEON BAR. Tu te connectes une fois, tes sessions restent enregistrées.</p>
-          <p>Le volume système de Windows se règle aussi depuis l'application, sans quitter ton jeu.</p>
-        </div>
-
-        <!-- SEULE CAPTURE CONSERVÉE -->
-        <div class="library-image">
-          <img src="assets/music-spotify.png" alt="Interface Spotify intégrée dans NEON BAR">
-        </div>
-      </div>
-    </section>
-
-    <!-- TÉLÉCHARGEMENT -->
-    <section class="download-section" id="telecharger">
-      <div class="download-content">
-        <p class="eyebrow">PRÊT À PASSER À L'ACTION ?</p>
-        <h2>Découvre <span>NEON BAR.</span></h2>
-        <p>Télécharge la version actuelle et rassemble ton univers gaming dans une seule application.</p>
-
-        <div class="download-version">
-          <span class="version-dot"></span>
-          Version <strong>v1.0.4</strong>
-          <span class="version-separator">•</span>
-          Windows 10 / 11
-          <span class="version-separator">•</span>
-          Installation x64
-        </div>
-
-        <a class="primary-link download-trigger btn-telecharger" href="#telecharger" data-open-download>
-          Télécharger NEON BAR <span>↓</span>
-        </a>
-        <p class="note">Si Windows affiche une alerte, clique sur « Informations complémentaires » puis « Exécuter quand même » : NEON BAR n'est pas encore signé, c'est normal pour un petit logiciel indépendant.</p>
-
-        <div class="download-community">
-          <a href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">Rejoindre le Discord</a>
-          <span>·</span>
-          <a href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">Soutenir le projet sur Ko-fi</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONCLUSION -->
-    <section class="closing">
-      <p class="eyebrow">NEON BAR</p>
-      <h2>Ton univers gaming.<br><span>À ta manière.</span></h2>
-      <p>Un espace unique pour suivre ton PC, gérer tes jeux et personnaliser ton expérience.</p>
-      <a class="primary-link" href="#accueil">Retour en haut ↑</a>
-    </section>
-
-  </main>
-
-  <!-- PIED DE PAGE -->
-  <footer>
-    <a class="footer-brand" href="#accueil">NEON BAR</a>
-    <span>Ton espace gaming</span>
-    <a class="privacy-link" href="privacy.html">Politique de confidentialité</a>
-    <a class="footer-community-link" href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">Ko-fi</a>
-    <a class="footer-community-link" href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">Discord</a>
-    <span>© 2026 NEON BAR</span>
-  </footer>
-
-  <!-- POPUP DE TÉLÉCHARGEMENT -->
-  <div class="download-modal" id="download-modal" aria-hidden="true">
-    <div class="download-modal-backdrop" data-close-download></div>
-
-    <section class="download-dialog" role="dialog" aria-modal="true" aria-labelledby="download-modal-title" aria-describedby="download-modal-description">
-      <button class="modal-close" type="button" aria-label="Fermer la fenêtre" data-close-download>×</button>
-
-      <p class="eyebrow">REJOINS L'UNIVERS NEON BAR</p>
-      <h2 id="download-modal-title">Comment veux-tu <span>continuer ?</span></h2>
-      <p id="download-modal-description">Choisis ce qui te convient. Tu peux télécharger l'application, soutenir son développement ou rejoindre la communauté.</p>
-
-      <div class="modal-options">
-        <a class="modal-option modal-download" href="https://github.com/benlalegende18/benlalegende18.github.io/releases/latest/download/NEON_BAR_Setup.exe">
-          <span class="modal-option-icon">↓</span>
-          <span class="modal-option-copy">
-            <strong>Télécharger directement</strong>
-            <small>NEON BAR v1.0.4 — installateur Windows x64</small>
-          </span>
-          <span class="modal-option-arrow">↗</span>
-        </a>
-
-        <a class="modal-option modal-kofi" href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">
-          <span class="modal-option-icon">♥</span>
-          <span class="modal-option-copy">
-            <strong>Soutenir sur Ko-fi</strong>
-            <small>Aider le projet à continuer d'évoluer</small>
-          </span>
-          <span class="modal-option-arrow">↗</span>
-        </a>
-
-        <a class="modal-option modal-discord" href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">
-          <span class="modal-option-icon">◎</span>
-          <span class="modal-option-copy">
-            <strong>Rejoindre le Discord</strong>
-            <small>Retrouver la communauté NEON BAR</small>
-          </span>
-          <span class="modal-option-arrow">↗</span>
-        </a>
-      </div>
-
-      <p class="modal-footnote">Merci de faire partie de l'aventure NEON BAR 💜</p>
-    </section>
-  </div>
-
-  <!-- MENU MOBILE ET POPUP -->
-  <script>
-    const toggle = document.querySelector('.menu-toggle');
-    const nav = document.querySelector('.nav');
-
-    toggle.addEventListener('click', () => {
-      const open = nav.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', String(open));
-    });
-
-    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      nav.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
-    }));
-
-    const downloadModal = document.querySelector('#download-modal');
-    const downloadTriggers = document.querySelectorAll('[data-open-download]');
-    const closeDownloadButtons = document.querySelectorAll('[data-close-download]');
-    let previousFocus = null;
-
-    function openDownloadModal(event) {
-      if (event) event.preventDefault();
-
-      previousFocus = document.activeElement;
-      downloadModal.classList.add('is-open');
-      downloadModal.setAttribute('aria-hidden', 'false');
-      document.body.classList.add('modal-open');
-      downloadModal.querySelector('.modal-close').focus();
-    }
-
-    function closeDownloadModal() {
-      if (!downloadModal.classList.contains('is-open')) return;
-
-      downloadModal.classList.remove('is-open');
-      downloadModal.setAttribute('aria-hidden', 'true');
-      document.body.classList.remove('modal-open');
-
-      if (previousFocus) previousFocus.focus();
-    }
-
-    downloadTriggers.forEach(trigger => {
-      trigger.addEventListener('click', openDownloadModal);
-    });
-
-    closeDownloadButtons.forEach(button => {
-      button.addEventListener('click', closeDownloadModal);
-    });
-
-    document.addEventListener('keydown', event => {
-      if (event.key === 'Escape') closeDownloadModal();
-    });
-  </script>
+<header class="site-header">
+<a class="brand" href="index.html"><img src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="46" height="46"><span>NEON BAR</span></a>
+<div class="recherche"><input id="recherche" type="search" placeholder="Rechercher une page, une fonction…" aria-label="Rechercher sur le site" autocomplete="off"><div id="resultats" class="resultats" hidden></div></div>
+<button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+<nav class="nav"><a href="index.html" class=actif>Accueil du site</a><a href="accueil-app.html">Accueil app</a><a href="bibliotheque.html">Bibliothèque</a><a href="performance.html">Performance</a><a href="musique.html">Musique</a><a href="rgb.html">RGB</a><a href="audio.html">Audio</a><a href="capture.html">Capture</a><a href="amis.html">Amis</a><a href="stats-gaming.html">Stats Gaming</a><a href="parametres.html">Paramètres</a><a href="discord.html">Discord</a><a href="prochainement.html">Prochainement</a><a href="telecharger.html">Télécharger</a><a href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">Rejoindre le Discord</a></nav>
+</header>
+<main class="wrap">
+<section class="hero"><div class="hero-copy"><p class="eyebrow">UN SEUL LOGICIEL. TOUT TON UNIVERS GAMING.</p>
+<h1>Bienvenue dans <span class="grad-text">ton espace gaming.</span></h1>
+<p class="lead">NEON BAR rassemble les outils essentiels de ton PC et de tes jeux dans une interface unique, pensée pour les joueurs. Version actuelle : <strong>v1.0.4</strong>.</p>
+<div class="hero-actions"><a class="btn btn-telecharger" href="telecharger.html">Télécharger NEON BAR ↓</a><a class="btn" href="#fonctionnalites">Découvrir les fonctionnalités</a><a class="btn btn-violet" href="prochainement.html">Prochainement sur NEON BAR</a></div></div>
+<div class="hero-visual"><figure class="capture"><img src="assets/accueil-app.svg" alt="Écran d’accueil de NEON BAR" loading="lazy" data-agrandir></figure></div></section>
+<section class="intro-strip"><div><strong>10 pages</strong><span>réunies dans une seule application</span></div><div><strong>PC &amp; jeux</strong><span>tes outils au même endroit</span></div><div><strong>Aucune télémétrie</strong><span>aucune donnée envoyée à l’auteur</span></div></section>
+<div id="fonctionnalites"><section class="section feature-row" id="accueil-app">
+<div class="feature-image"><figure class="capture"><img src="assets/accueil-app.svg" alt="Écran d’accueil de NEON BAR avec les cartes des modules" loading="lazy" data-agrandir></figure></div>
+<div class="feature-copy"><span class="number" style="color:#38bdf8">01 / ACCUEIL</span><h2>Accueil</h2><p>Tout NEON BAR au même endroit, dès l’ouverture.</p><p>L’accueil regroupe les raccourcis vers toutes les pages de NEON BAR : Performance, RGB, Paramètres, Capture, Stats Gaming, Amis, Audio, Bibliothèque et Musique.</p><a class="btn" href="accueil-app.html">Découvrir Accueil</a></div></section><section class="section feature-row reverse" id="bibliotheque">
+<div class="feature-image"><figure class="capture"><img src="assets/bibliotheque.svg" alt="Bibliothèque de jeux NEON BAR" loading="lazy" data-agrandir></figure></div>
+<div class="feature-copy"><span class="number" style="color:#ec4899">02 / BIBLIOTHÈQUE</span><h2>Bibliothèque</h2><p>Tous tes jeux au même endroit.</p><p>Tes jeux Steam et Epic Games sont détectés automatiquement. Les jeux Xbox PC s’ajoutent avec le bouton « Ajouter un jeu », et les autres jeux en choisissant leur fichier.</p><a class="btn" href="bibliotheque.html">Découvrir Bibliothèque</a></div></section><section class="section feature-row" id="performance">
+<div class="feature-image"><figure class="capture"><img src="assets/performance.svg" alt="Page Performance affichant processeur, mémoire, cartes graphiques et réseau" loading="lazy" data-agrandir></figure></div>
+<div class="feature-copy"><span class="number" style="color:#38bdf8">03 / PERFORMANCE</span><h2>Performance</h2><p>Garde un œil sur ton PC, avec de vraies valeurs.</p><p>NEON BAR affiche le pourcentage du processeur, de la RAM et du réseau, lus directement sur ton PC.</p><a class="btn" href="performance.html">Découvrir Performance</a></div></section><section class="section feature-row reverse" id="musique">
+<div class="feature-image"><figure class="capture"><img src="assets/musique-spotify.svg" alt="Spotify affiché dans la page Musique de NEON BAR" loading="lazy" data-agrandir></figure></div>
+<div class="feature-copy"><span class="number" style="color:#fb2c7d">04 / MUSIQUE</span><h2>Musique</h2><p>Tes services de musique dans l’app.</p><p>Spotify, Deezer, YouTube Music et Apple Music s’affichent dans NEON BAR. Tu te connectes une fois, ta session reste gardée localement sur ton PC, comme dans un navigateur.</p><a class="btn" href="musique.html">Découvrir Musique</a></div></section><section class="section feature-row" id="rgb">
+<div class="feature-image"><figure class="capture"><img src="assets/rgb.svg" alt="Page RGB avec curseurs rouge, vert et bleu" loading="lazy" data-agrandir></figure></div>
+<div class="feature-copy"><span class="number" style="color:#f97316">05 / RGB</span><h2>RGB</h2><p>Crée les couleurs qui te ressemblent.</p><p>Trois curseurs, rouge, vert et bleu, pour fabriquer ta couleur exacte, ou des profils déjà prêts en un clic.</p><a class="btn" href="rgb.html">Découvrir RGB</a></div></section><section class="section feature-row reverse" id="audio">
+<div class="feature-image"><figure class="capture"><img src="assets/audio.svg" alt="Page Audio avec volume, périphériques et niveaux" loading="lazy" data-agrandir></figure></div>
+<div class="feature-copy"><span class="number" style="color:#22c55e">06 / AUDIO</span><h2>Audio</h2><p>Maîtrise ton environnement sonore.</p><p>Volume, casque, enceintes et micro se règlent ici, sans ouvrir les paramètres Windows.</p><a class="btn" href="audio.html">Découvrir Audio</a></div></section><section class="section feature-row" id="capture">
+<div class="feature-image"><figure class="capture"><img src="assets/capture.svg" alt="Page Capture avec photo, vidéo et galerie" loading="lazy" data-agrandir></figure></div>
+<div class="feature-copy"><span class="number" style="color:#a855f7">07 / CAPTURE</span><h2>Capture</h2><p>Garde tes meilleurs moments.</p><p>Photo d’écran ou vidéo de ta partie, en plein écran ou sur une seule fenêtre.</p><a class="btn" href="capture.html">Découvrir Capture</a></div></section><section class="section feature-row reverse" id="amis">
+<div class="feature-image"><figure class="capture"><img src="assets/amis-steam.svg" alt="Liste d’amis Steam dans NEON BAR" loading="lazy" data-agrandir></figure></div>
+<div class="feature-copy"><span class="number" style="color:#e2e8f0">08 / AMIS</span><h2>Amis</h2><p>Retrouve tes amis Steam et Xbox.</p><p>Avec ta connexion Steam, ta liste d’amis s’affiche dans NEON BAR : qui est en ligne, la dernière connexion et le dernier jeu quand le profil le montre.</p><a class="btn" href="amis.html">Découvrir Amis</a></div></section><section class="section feature-row" id="stats-gaming">
+<div class="feature-image"><figure class="capture"><img src="assets/stats-steam.svg" alt="Statistiques Steam dans NEON BAR" loading="lazy" data-agrandir></figure></div>
+<div class="feature-copy"><span class="number" style="color:#6366f1">09 / STATS GAMING</span><h2>Stats Gaming</h2><p>Tes statistiques de jeu, jeu par jeu.</p><p>Pour Steam, NEON BAR utilise l’API Web Steam officielle avec ta clé et ton identifiant SteamID64, et un bouton t’aide à trouver ce numéro. Pour Xbox, les statistiques passent par OpenXBL, un service tiers, avec ta clé.</p><a class="btn" href="stats-gaming.html">Découvrir Stats Gaming</a></div></section><section class="section feature-row reverse" id="parametres">
+<div class="feature-image"><figure class="capture"><img src="assets/accueil-app.svg" alt="Accueil de NEON BAR avec la carte Paramètres" loading="lazy" data-agrandir></figure></div>
+<div class="feature-copy"><span class="number" style="color:#94a3b8">10 / PARAMÈTRES</span><h2>Paramètres</h2><p>Configure NEON BAR à ta façon.</p><p>Dans les Paramètres, tu règles l’apparence : couleur d’accentuation, opacité du fond, thème et résolution de l’interface.</p><a class="btn" href="parametres.html">Découvrir Paramètres</a></div></section></div>
+<section class="section feature-row"><div class="feature-image discord-capture"><figure class="capture"><img src="assets/discord-salons.svg" alt="Salons du Discord NEON BAR" loading="lazy" data-agrandir></figure></div>
+<div class="feature-copy"><span class="number">COMMUNAUTÉ</span><h2>Le Discord NEON BAR</h2><p>Annonces, aide, idées, signalement de bugs et discussion entre utilisateurs.</p><a class="btn" href="discord.html">Découvrir le Discord</a></div></section>
+<section class="section centre"><h2>Prêt à essayer ?</h2><p>NEON BAR v1.0.4 pour Windows, gratuit.</p><a class="btn btn-telecharger" href="telecharger.html">Télécharger NEON BAR</a></section>
+</main><footer>
+<img src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="72" height="72">
+<p><strong>NEON BAR</strong> — Ton espace gaming. Version actuelle : v1.0.4.</p>
+<p><a href="telecharger.html">Télécharger</a> · <a href="discord.html">Discord</a> · <a href="prochainement.html">Prochainement</a> · <a href="privacy.html">Politique de confidentialité</a> · <a href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">Ko-fi</a></p>
+<p class="muted">Aucune donnée n’est envoyée à l’auteur de NEON BAR : pas de serveur, pas de compte, pas de télémétrie.</p>
+</footer>
+<div id="visionneuse" class="visionneuse" hidden><button class="fermer" aria-label="Fermer">✕</button><button class="precedent" aria-label="Image précédente">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="suivant" aria-label="Image suivante">›</button></div>
+<script src="script.js?v=3"></script>
 </body>
 </html>
