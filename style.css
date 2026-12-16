@@ -235,3 +235,13 @@ h1,h2,h3,p,li,a,summary{overflow-wrap:break-word}
  .badge{font-size:12.5px;padding:4px 11px}
  .resultats a{padding:13px 15px;font-size:17px}
 }
+
+/* Ordre image/texte accueil : vraie alternance ordinateur, texte avant image en une colonne */
+.feature-row .feature-copy{order:1}
+.feature-row .feature-image{order:2}
+.feature-row.reverse .feature-image{order:1}
+.feature-row.reverse .feature-copy{order:2}
+@media(max-width:1080px){
+ .feature-row .feature-copy,.feature-row.reverse .feature-copy{order:1}
+ .feature-row .feature-image,.feature-row.reverse .feature-image{order:2}
+}
