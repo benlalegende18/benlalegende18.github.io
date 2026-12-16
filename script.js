@@ -67,7 +67,7 @@ if(vis){
 }
 // Pop-up de téléchargement
 (function(){
- const liens=document.querySelectorAll('a[href*="NEON_BAR_Setup.exe"]');
+ const liens=document.querySelectorAll('[data-ouvrir-popup-telechargement]');
  if(!liens.length)return;
  const fond=document.createElement('div');
  fond.className='popup-telechargement';fond.hidden=true;
@@ -77,5 +77,5 @@ if(vis){
  fond.querySelector('.popup-fermer').addEventListener('click',fermer);
  fond.addEventListener('click',e=>{if(e.target===fond)fermer();});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!fond.hidden)fermer();});
- liens.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();fond.hidden=false;}));
+ liens.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();fond.hidden=false;},true));
 })();
