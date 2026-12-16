@@ -16,6 +16,10 @@ const INDEX=[
  {t:"Prochainement",d:"Stream Deck en réflexion, Epic en préparation, version 1.0.4",u:"prochainement.html"},
  {t:"Télécharger",d:"NEON BAR v1.0.4 pour Windows, alerte Windows",u:"telecharger.html"},
  {t:"Politique de confidentialité",d:"Aucune donnée envoyée à l'auteur, clés, sessions locales",u:"privacy.html"},
+ {t:"Fonctionnalités",d:"Les 10 pages de NEON BAR en cartes",u:"fonctionnalites.html"},
+ {t:"Nouveautés",d:"Changements des versions 1.0.4, 1.0.3 et 1.0.2",u:"nouveautes.html"},
+ {t:"Questions fréquentes",d:"Gratuit, données, comptes, mises à jour, signaler un bug",u:"telecharger.html#faq"},
+ {t:"Étiquettes des idées",d:"Tags du salon idées Discord, vote pouce",u:"discord.html#etiquettes-idees"},
 ];
 const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 const input=document.getElementById("recherche"),box=document.getElementById("resultats");

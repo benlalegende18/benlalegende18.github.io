@@ -79,3 +79,21 @@ footer a{color:var(--txt2)}footer .muted{color:#a79bd0}
  .nav.ouvert{display:flex}
  body{font-size:18px}
 }
+
+.badge{display:inline-block;padding:5px 14px;border-radius:999px;background:linear-gradient(92deg,var(--violet),var(--magenta));color:#fff;font-weight:800;font-size:.92rem;margin:6px 0}
+.cartes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin:28px 0}
+.carte{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}
+.carte h2,.carte h3{font-size:1.45rem}
+.carte p{color:var(--txt2)}
+.carte-lien{color:var(--txt);text-decoration:none;display:block}
+.carte-lien:hover h2{color:#7dd3fc}
+.carte .capture{margin:0 0 16px}
+.carte-liens{display:flex;gap:10px;flex-wrap:wrap}
+.faq{text-align:left}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:12px 0}
+.faq summary{cursor:pointer;font-weight:800;font-size:1.15rem}
+.faq details p{color:var(--txt2)}
+.tags{display:flex;gap:9px;flex-wrap:wrap}
+.tag{padding:6px 15px;border:1px solid var(--line);border-radius:999px;background:rgba(168,85,247,.18);font-weight:700}
+.prev-next{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}
+.version{border-top:1px solid var(--line)}
