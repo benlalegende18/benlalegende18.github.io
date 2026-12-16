@@ -23,16 +23,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Exo+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
-<header class="site-header">
-<a class="brand" href="index.html"><img src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="46" height="46"><span>NEON BAR</span></a>
-<div class="recherche"><input id="recherche" type="search" placeholder="Rechercher une page, une fonction…" aria-label="Rechercher sur le site" autocomplete="off"><div id="resultats" class="resultats" hidden></div></div>
-<button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-<nav class="nav"><a href="index.html">Accueil du site</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="accueil-app.html">Accueil app</a><a href="bibliotheque.html">Bibliothèque</a><a href="performance.html">Performance</a><a href="musique.html">Musique</a><a href="rgb.html">RGB</a><a href="audio.html">Audio</a><a href="capture.html">Capture</a><a href="amis.html">Amis</a><a href="stats-gaming.html">Stats Gaming</a><a href="parametres.html">Paramètres</a><a href="discord.html">Discord</a><a href="nouveautes.html">Nouveautés</a><a href="prochainement.html">Prochainement</a><a href="telecharger.html">Télécharger</a><a href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">Rejoindre le Discord</a></nav>
-</header>
-<main class="wrap page texte"><p class="retour"><a class="btn" href="index.html">← Retour à l’accueil</a></p>
+<header class="site-header"><div class="bar wrap">
+<a class="brand" href="index.html"><img class="logo-img small" src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="58" height="58"><span class="brand-name">NEON <span class="grad-text">BAR</span></span></a>
+<nav class="nav main" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="discord.html">Discord</a><a href="nouveautes.html">Nouveautés</a><a href="prochainement.html">Prochainement</a><a href="privacy.html" class=actif>Confidentialité</a></nav>
+<div class="recherche search"><input id="recherche" type="search" placeholder="Rechercher : RGB, Stats…" aria-label="Rechercher sur le site" autocomplete="off"><kbd>/</kbd><div id="resultats" class="resultats results" hidden></div></div>
+<a class="btn btn-telecharger small" href="telecharger.html">Télécharger</a>
+</div></header>
+<main class="wrap page texte"><p class="retour"><a class="btn ghost" href="index.html">← Retour à l’accueil</a></p>
   <h1>Politique de confidentialité de NEON BAR</h1>
   <p class="muted">Dernière mise à jour : 16 décembre 2026</p>
 
@@ -65,13 +65,11 @@
 
   <h2>10. Modifications</h2>
   <p>Cette politique peut évoluer avec les fonctions de l’application. La date en haut de page indique la dernière mise à jour.</p>
-<p class="retour"><a class="btn" href="index.html">← Retour à l’accueil</a></p></main><footer>
-<img src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="72" height="72">
-<p><strong>NEON BAR</strong> — Ton espace gaming. Version actuelle : v1.0.4.</p>
-<p><a href="fonctionnalites.html">Fonctionnalités</a> · <a href="telecharger.html">Télécharger</a> · <a href="discord.html">Discord</a> · <a href="nouveautes.html">Nouveautés</a> · <a href="prochainement.html">Prochainement</a> · <a href="privacy.html">Politique de confidentialité</a> · <a href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">Ko-fi</a></p>
-<p class="muted">Aucune donnée n’est envoyée à l’auteur de NEON BAR : pas de serveur, pas de compte, pas de télémétrie.</p>
-</footer>
+<p class="retour"><a class="btn ghost" href="index.html">← Retour à l’accueil</a></p></main><footer><div class="wrap"><div class="cols">
+<div class="foot-brand"><img class="logo-img footer" src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="66" height="66"><p><strong>NEON BAR</strong> — Ton espace gaming.<br>Version actuelle : v1.0.4.</p></div>
+<nav aria-label="Pied de page"><a href="index.html">Accueil</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="discord.html">Discord</a><a href="nouveautes.html">Nouveautés</a><a href="prochainement.html">Prochainement</a><a href="telecharger.html">Télécharger</a><a href="privacy.html">Confidentialité</a><a href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">Ko-fi</a></nav>
+</div><p class="fine muted">Aucune donnée n’est envoyée à l’auteur de NEON BAR : pas de serveur, pas de compte, pas de télémétrie.</p></div></footer>
 <div id="visionneuse" class="visionneuse" hidden><button class="fermer" aria-label="Fermer">✕</button><button class="precedent" aria-label="Image précédente">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="suivant" aria-label="Image suivante">›</button></div>
-<script src="script.js?v=4"></script>
+<script src="script.js?v=5"></script>
 </body>
 </html>
