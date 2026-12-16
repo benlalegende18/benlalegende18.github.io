@@ -246,6 +246,53 @@ h1,h2,h3,p,li,a,summary{overflow-wrap:break-word}
  .feature-row .feature-image,.feature-row.reverse .feature-image{order:2}
 }
 
+
+/* En-tête pleine largeur : grand logo à gauche, menu, Télécharger après Confidentialité, recherche à droite */
+.site-header{width:100%}
+.site-header .bar{width:100%;max-width:none;margin:0;padding:10px clamp(16px,2.4vw,42px);display:flex;align-items:center;flex-wrap:nowrap;gap:clamp(10px,1.4vw,24px)}
+.site-header .brand{flex:none;gap:14px}
+.site-header .logo-img.small{width:76px;height:76px;border-radius:18px}
+.site-header .brand-name{font-size:25px}
+.site-header nav.main{display:flex;flex:none;flex-wrap:nowrap;gap:2px}
+.site-header nav.main a{white-space:nowrap}
+.site-header .btn-telecharger{flex:none;white-space:nowrap}
+.site-header .search{margin-left:auto;flex:1 1 230px;min-width:180px;max-width:330px}
+@media(max-width:1420px){
+ .site-header .bar{gap:10px;padding-inline:18px}
+ .site-header .logo-img.small{width:68px;height:68px}
+ .site-header .brand-name{font-size:21px}
+ .site-header nav.main a{font-size:15.5px;padding:9px 7px}
+ .site-header .btn.small{padding:9px 16px;font-size:16px}
+ .site-header .search{flex-basis:205px;min-width:165px}
+}
+@media(max-width:1180px){
+ .site-header .bar{flex-wrap:wrap;row-gap:8px}
+ .site-header .brand{order:1}
+ .site-header .search{order:2;flex:1 1 240px;max-width:420px}
+ .site-header nav.main{order:3;width:auto;flex:1 1 auto;overflow-x:auto;scrollbar-width:none}
+ .site-header nav.main::-webkit-scrollbar{display:none}
+ .site-header .btn-telecharger{order:4}
+ .site-header .logo-img.small{width:64px;height:64px}
+ .site-header .brand-name{font-size:20px}
+}
+@media(max-width:760px){
+ .site-header .bar{padding:10px 16px;gap:10px}
+ .site-header .brand{order:1;gap:10px}
+ .site-header .logo-img.small{width:58px;height:58px;border-radius:15px}
+ .site-header .brand-name{display:block!important;font-size:18px;white-space:nowrap}
+ .site-header .menu-toggle{order:2;margin-left:auto}
+ .site-header .btn-telecharger{order:3;min-height:46px;padding:9px 14px;font-size:15.5px}
+ .site-header .search{order:4;flex:1 1 100%;max-width:none;margin-left:0}
+ .site-header nav.main{order:5;width:100%}
+}
+@media(max-width:430px){
+ .site-header .brand{gap:8px}
+ .site-header .brand-name{display:block!important;font-size:15.5px;letter-spacing:.02em}
+ .site-header .menu-toggle{width:44px;height:44px}
+ .site-header .logo-img.small{width:52px;height:52px}
+ .site-header .btn-telecharger{padding-inline:11px}
+}
+
 /* Reflet et lueur périodiques sur tous les logos NEON BAR : en-tête, pied de page, grand logo, pop-up */
 .logo-reflet{position:relative;isolation:isolate;display:inline-block;flex:none;border-radius:14px;overflow:hidden;line-height:0;animation:logo-lueur 7s ease-in-out infinite;will-change:box-shadow}
 .logo-reflet img,img[src$="assets/logo-neon-bar.svg"]{display:block;position:relative;z-index:1;animation:logo-eclat 7s ease-in-out infinite}
