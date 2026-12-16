@@ -65,3 +65,18 @@ if(vis){
   if(e.key==="ArrowLeft"){idx=(idx-1+list.length)%list.length;show();}
  });
 }
+// Pop-up de téléchargement
+(function(){
+ const liens=document.querySelectorAll('a[href*="NEON_BAR_Setup.exe"]');
+ if(!liens.length)return;
+ const fond=document.createElement('div');
+ fond.className='popup-telechargement';fond.hidden=true;
+ fond.innerHTML='<div class="popup-carte" role="dialog" aria-modal="true" aria-labelledby="popup-titre"><button class="popup-fermer" aria-label="Fermer">✕</button><p class="eyebrow">TÉLÉCHARGEMENT</p><h2 id="popup-titre">Le téléchargement démarre</h2><p>NEON BAR <strong>version 1.0.4</strong> se télécharge. Une fois le fichier arrivé, lance <strong>NEON_BAR_Setup.exe</strong> pour installer l’application.</p><p class="note">⚠️ Windows peut afficher une alerte : clique « Informations complémentaires » puis « Exécuter quand même ». NEON BAR n’est pas encore signé, c’est normal pour un petit programme indépendant.</p><button class="btn btn-telecharger popup-ok">Fermer</button></div>';
+ document.body.appendChild(fond);
+ const fermer=()=>{fond.hidden=true;};
+ fond.querySelector('.popup-fermer').addEventListener('click',fermer);
+ fond.querySelector('.popup-ok').addEventListener('click',fermer);
+ fond.addEventListener('click',e=>{if(e.target===fond)fermer();});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!fond.hidden)fermer();});
+ liens.forEach(a=>a.addEventListener('click',()=>{fond.hidden=false;}));
+})();

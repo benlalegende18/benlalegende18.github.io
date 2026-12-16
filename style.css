@@ -112,3 +112,11 @@ footer nav a:hover{color:#fff}footer .fine{margin-top:20px;font-size:15px}
 .visionneuse .fermer{position:absolute;top:20px;right:20px}
 @media(max-width:1020px){.cartes{grid-template-columns:repeat(2,1fr)}.detail{grid-template-columns:1fr;gap:34px}.feature-row,.feature-row.reverse{grid-template-columns:1fr;gap:34px}.feature-row.reverse .feature-copy{order:1}.feature-row.reverse .feature-image{order:2}.hero{grid-template-columns:1fr}.discord-bloc{grid-template-columns:1fr}}
 @media(max-width:680px){body{font-size:18px}.bar{gap:10px 14px}nav.main{order:3;width:100%}nav.main a{padding:8px;font-size:16.5px}.search{order:2;flex:1 1 100%;margin-left:0}.search kbd{display:none}.bar .btn.small{display:none}.cartes,.salons,.intro-strip{grid-template-columns:1fr}.galerie{grid-template-columns:1fr 1fr}.visionneuse button{width:50px;height:50px}}
+.popup-telechargement{position:fixed;inset:0;z-index:120;background:rgba(3,4,12,.82);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:24px}
+.popup-telechargement[hidden]{display:none}
+.popup-carte{position:relative;max-width:560px;width:100%;background:linear-gradient(160deg,rgba(30,20,70,.97),rgba(10,12,34,.97));border:1px solid var(--violet);border-radius:24px;padding:38px 40px;box-shadow:0 0 44px rgba(168,85,247,.45);text-align:left}
+.popup-carte h2{font-size:32px;margin:8px 0 14px}
+.popup-carte p{color:var(--txt2);font-size:19px}
+.popup-carte .note{margin:20px 0}
+.popup-fermer{position:absolute;top:16px;right:16px;background:rgba(20,24,52,.85);color:#fff;border:1px solid var(--line);border-radius:50%;width:44px;height:44px;font-size:20px;cursor:pointer}
+.popup-ok{margin-top:6px;cursor:pointer;border:none;font:inherit}
