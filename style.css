@@ -245,3 +245,14 @@ h1,h2,h3,p,li,a,summary{overflow-wrap:break-word}
  .feature-row .feature-copy,.feature-row.reverse .feature-copy{order:1}
  .feature-row .feature-image,.feature-row.reverse .feature-image{order:2}
 }
+
+/* Reflet et lueur périodiques sur tous les logos NEON BAR */
+.logo-reflet{position:relative;display:inline-block;flex:none;border-radius:14px;overflow:hidden;line-height:0;animation:logo-lueur 7s ease-in-out infinite}
+.logo-reflet img{display:block}
+.logo-reflet::after{content:"";position:absolute;inset:-20% auto -20% 0;width:55%;pointer-events:none;background:linear-gradient(105deg,transparent,rgba(255,255,255,.08) 30%,rgba(255,255,255,.55) 50%,rgba(125,211,252,.35) 62%,transparent);transform:translateX(-190%) skewX(-18deg);animation:logo-reflet 7s ease-in-out infinite}
+.logo-reflet.grand{border-radius:26px}
+.popup-logo{width:64px;height:64px;margin-bottom:14px}
+.popup-logo img{width:64px;height:64px;object-fit:cover;border-radius:14px;border:1px solid rgba(217,70,239,.55)}
+@keyframes logo-reflet{0%,68%{transform:translateX(-190%) skewX(-18deg)}86%,100%{transform:translateX(320%) skewX(-18deg)}}
+@keyframes logo-lueur{0%,68%,100%{box-shadow:0 0 12px rgba(168,85,247,.35)}80%{box-shadow:0 0 26px rgba(217,70,239,.75),0 0 10px rgba(56,189,248,.55)}}
+@media(prefers-reduced-motion:reduce){.logo-reflet,.logo-reflet::after{animation:none}.logo-reflet::after{display:none}}
