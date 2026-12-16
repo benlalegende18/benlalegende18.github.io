@@ -246,13 +246,18 @@ h1,h2,h3,p,li,a,summary{overflow-wrap:break-word}
  .feature-row .feature-image,.feature-row.reverse .feature-image{order:2}
 }
 
-/* Reflet et lueur périodiques sur tous les logos NEON BAR */
-.logo-reflet{position:relative;display:inline-block;flex:none;border-radius:14px;overflow:hidden;line-height:0;animation:logo-lueur 7s ease-in-out infinite}
-.logo-reflet img{display:block}
-.logo-reflet::after{content:"";position:absolute;inset:-20% auto -20% 0;width:55%;pointer-events:none;background:linear-gradient(105deg,transparent,rgba(255,255,255,.08) 30%,rgba(255,255,255,.55) 50%,rgba(125,211,252,.35) 62%,transparent);transform:translateX(-190%) skewX(-18deg);animation:logo-reflet 7s ease-in-out infinite}
+/* Reflet et lueur périodiques sur tous les logos NEON BAR : en-tête, pied de page, grand logo, pop-up */
+.logo-reflet{position:relative;isolation:isolate;display:inline-block;flex:none;border-radius:14px;overflow:hidden;line-height:0;animation:logo-lueur 7s ease-in-out infinite;will-change:box-shadow}
+.logo-reflet img,img[src$="assets/logo-neon-bar.svg"]{display:block;position:relative;z-index:1;animation:logo-eclat 7s ease-in-out infinite}
+.logo-reflet::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22),inset 0 0 18px rgba(56,189,248,.18);opacity:.55;animation:logo-bordure 7s ease-in-out infinite}
+.logo-reflet::after{content:"";position:absolute;top:-25%;bottom:-25%;left:0;z-index:3;width:62%;pointer-events:none;background:linear-gradient(105deg,transparent 0%,rgba(125,211,252,.18) 24%,rgba(255,255,255,.88) 48%,rgba(240,171,252,.62) 60%,transparent 100%);mix-blend-mode:screen;filter:blur(.4px);transform:translateX(-210%) skewX(-18deg);animation:logo-reflet-passage 7s ease-in-out infinite;will-change:transform}
 .logo-reflet.grand{border-radius:26px}
 .popup-logo{width:64px;height:64px;margin-bottom:14px}
 .popup-logo img{width:64px;height:64px;object-fit:cover;border-radius:14px;border:1px solid rgba(217,70,239,.55)}
-@keyframes logo-reflet{0%,68%{transform:translateX(-190%) skewX(-18deg)}86%,100%{transform:translateX(320%) skewX(-18deg)}}
-@keyframes logo-lueur{0%,68%,100%{box-shadow:0 0 12px rgba(168,85,247,.35)}80%{box-shadow:0 0 26px rgba(217,70,239,.75),0 0 10px rgba(56,189,248,.55)}}
-@media(prefers-reduced-motion:reduce){.logo-reflet,.logo-reflet::after{animation:none}.logo-reflet::after{display:none}}
+.brand-name,.foot-brand strong{animation:logo-texte-lueur 7s ease-in-out infinite}
+@keyframes logo-reflet-passage{0%,12%{transform:translateX(-210%) skewX(-18deg)}30%,100%{transform:translateX(340%) skewX(-18deg)}}
+@keyframes logo-lueur{0%,12%,42%,100%{box-shadow:0 0 12px rgba(168,85,247,.38)}24%{box-shadow:0 0 30px rgba(217,70,239,.9),0 0 14px rgba(56,189,248,.75)}}
+@keyframes logo-eclat{0%,12%,42%,100%{filter:brightness(1) saturate(1)}24%{filter:brightness(1.22) saturate(1.18)}}
+@keyframes logo-bordure{0%,12%,42%,100%{opacity:.45}24%{opacity:1}}
+@keyframes logo-texte-lueur{0%,12%,42%,100%{text-shadow:none}24%{text-shadow:0 0 12px rgba(217,70,239,.85),0 0 5px rgba(56,189,248,.75)}}
+@media(prefers-reduced-motion:reduce){.logo-reflet,.logo-reflet::before,.logo-reflet::after,.logo-reflet img,img[src$="assets/logo-neon-bar.svg"],.brand-name,.foot-brand strong{animation:none!important}.logo-reflet::after{display:none}}
