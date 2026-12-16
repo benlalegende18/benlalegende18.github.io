@@ -1,17 +1,15 @@
-NEON BAR — site de présentation
+NEON BAR — site de présentation (neonbar.duckdns.org)
 
-CONTENU
-- index.html : page complète du site
-- style.css : mise en page responsive
-- assets/ : captures fournies, associées à leur bonne rubrique
+STRUCTURE
+- index.html : accueil avec résumés et boutons Découvrir
+- accueil-app.html, bibliotheque.html, performance.html, musique.html, rgb.html,
+  audio.html, capture.html, amis.html, stats-gaming.html, parametres.html :
+  une page par fonctionnalité de l'application
+- discord.html, prochainement.html, telecharger.html, privacy.html
+- style.css, script.js : design néon, recherche du site, visionneuse d'images
+- assets/ : captures réelles de l'application, allégées, noms en minuscules avec tirets
+- sitemap.xml, robots.txt : référencement
 
-MISE EN LIGNE SUR GITHUB PAGES
-1. Décompressez neon_bar_site.zip sur votre ordinateur.
-2. Ouvrez le dépôt GitHub qui publie actuellement le site.
-3. Dans le dépôt, ouvrez le dossier racine (là où se trouve index.html).
-4. Remplacez l'ancien index.html et ajoutez style.css ainsi que le dossier assets avec tout son contenu.
-5. Validez avec Commit changes. GitHub Pages publiera la nouvelle version automatiquement.
-
-IMPORTANT
-Conservez exactement les noms des fichiers dans assets : les chemins des images sont utilisés dans index.html.
-Les captures Steam et Xbox sont séparées entre vue d'ensemble et détail des succès. La rubrique Epic Games est indiquée « À venir prochainement », conformément au document fourni.
+MAINTENANCE
+- Nouvelle page : ajouter son entrée dans INDEX de script.js et dans sitemap.xml.
+- Version affichée : v1.0.4, téléchargement via releases/latest.
