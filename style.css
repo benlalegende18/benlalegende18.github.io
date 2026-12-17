@@ -309,3 +309,11 @@ h1,h2,h3,p,li,a,summary{overflow-wrap:break-word}
 @keyframes logo-bordure{0%,12%,42%,100%{opacity:.45}24%{opacity:1}}
 @keyframes logo-texte-lueur{0%,12%,42%,100%{text-shadow:none}24%{text-shadow:0 0 12px rgba(217,70,239,.85),0 0 5px rgba(56,189,248,.75)}}
 @media(prefers-reduced-motion:reduce){.logo-reflet,.logo-reflet::before,.logo-reflet::after,.logo-reflet img,img[src$="assets/logo-neon-bar.svg"],.brand-name,.foot-brand strong{animation:none!important}.logo-reflet::after{display:none}}
+
+/* En-tête avec Don et FAQ : resserrer avant le passage en menu défilant */
+@media(max-width:1550px){
+ .site-header .bar{gap:10px;padding-inline:18px}
+ .site-header .brand-name{font-size:22px}
+ .site-header nav.main a{font-size:16px;padding:9px 7px}
+ .site-header .search{flex-basis:200px;min-width:165px}
+}
