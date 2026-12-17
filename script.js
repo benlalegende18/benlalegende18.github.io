@@ -3,7 +3,7 @@
 const INDEX=[
  {t:"Accueil",d:"Présentation de NEON BAR",u:"index.html"},
  {t:"Accueil de l'app",d:"Raccourcis vers toutes les pages",u:"accueil-app.html"},
- {t:"Bibliothèque",d:"Jeux Steam et Epic détectés, Xbox PC par bouton, images SteamGridDB",u:"bibliotheque.html"},
+ {t:"Bibliothèque",d:"Tous les jeux détectés et ajoutés automatiquement, jaquettes SteamGridDB",u:"bibliotheque.html"},
  {t:"Performance",d:"Processeur, RAM, NVIDIA, GPU Intel estimé, réseau",u:"performance.html"},
  {t:"Musique",d:"Spotify, Deezer, YouTube Music, Apple Music, sessions gardées",u:"musique.html"},
  {t:"RGB",d:"Curseurs rouge vert bleu, profils, couleurs favorites",u:"rgb.html"},
