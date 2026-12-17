@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#08051a">
 <title>Prochainement — NEON BAR</title>
-<meta name="description" content="Prochainement sur NEON BAR : plugin Stream Deck en réflexion et Epic Games en préparation. Version actuelle 1.0.4.">
+<meta name="description" content="Version 1.0.5 prête, sortie bientôt : barre néon personnalisable, fond d’écran, Capture réparée, OBS Studio contrôlé depuis NEON BAR et réouverture après mise à jour. Version actuelle 1.0.4.">
 <meta name="robots" content="max-image-preview:large">
 <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png?v=3">
 <link rel="shortcut icon" href="/favicon.ico?v=3">
@@ -15,12 +15,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NEON BAR">
 <meta property="og:title" content="Prochainement — NEON BAR">
-<meta property="og:description" content="Prochainement sur NEON BAR : plugin Stream Deck en réflexion et Epic Games en préparation. Version actuelle 1.0.4.">
+<meta property="og:description" content="Version 1.0.5 prête, sortie bientôt : barre néon personnalisable, fond d’écran, Capture réparée, OBS Studio contrôlé depuis NEON BAR et réouverture après mise à jour. Version actuelle 1.0.4.">
 <meta property="og:image" content="https://neonbar.duckdns.org/favicon.png">
 <meta property="og:url" content="https://neonbar.duckdns.org/prochainement.html">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Prochainement — NEON BAR">
-<meta name="twitter:description" content="Prochainement sur NEON BAR : plugin Stream Deck en réflexion et Epic Games en préparation. Version actuelle 1.0.4.">
+<meta name="twitter:description" content="Version 1.0.5 prête, sortie bientôt : barre néon personnalisable, fond d’écran, Capture réparée, OBS Studio contrôlé depuis NEON BAR et réouverture après mise à jour. Version actuelle 1.0.4.">
 <meta name="twitter:image" content="https://neonbar.duckdns.org/favicon.png">
 <link rel="stylesheet" href="assets/polices.css?v=1">
 <link rel="stylesheet" href="style.css?v=16">
@@ -32,16 +32,21 @@
 <a class="btn btn-telecharger small" href="telecharger.html">Télécharger</a>
 <div class="recherche search"><input id="recherche" type="search" placeholder="Rechercher : RGB, Stats…" aria-label="Rechercher sur le site" autocomplete="off"><kbd>/</kbd><div id="resultats" class="resultats results" hidden></div></div>
 </div></header>
-<main class="wrap page page-large"><p class="eyebrow">VERSION ACTUELLE : 1.0.4</p><h1>Prochainement sur NEON BAR</h1>
-<p class="lead">La version 1.0.4 est disponible : valeurs Performance réelles, profils Steam et Xbox dans l’app, dernière connexion des amis et aide SteamID64.</p>
-<h2>En réflexion</h2><p><strong>Plugin Stream Deck</strong> : piloter NEON BAR depuis les boutons d’un Stream Deck, par exemple sur un second écran. Idée proposée par la communauté sur le Discord, à l’étude avec le kit de développement Elgato.</p>
-<h2>En préparation</h2><p><strong>Epic Games</strong> : les statistiques et les amis Epic arriveront dans une prochaine version. Pour l’instant, tous les jeux sont déjà ajoutés automatiquement dans la Bibliothèque.</p>
+<main class="wrap page page-large"><p class="eyebrow">VERSION ACTUELLE : 1.0.4</p><h1>Prêt, sortie bientôt — Version 1.0.5</h1>
+<p class="lead">La prochaine version de NEON BAR est prête et sortira bientôt. Elle apporte une personnalisation beaucoup plus poussée, une page Capture entièrement réparée et améliorée, et le contrôle d’OBS Studio directement depuis NEON BAR.</p>
+<h2 id="barre-neon-personnalisable">Une barre de gauche néon personnalisable</h2><p>La barre de navigation a un nouveau design néon avec icônes, lueur, reflet qui passe doucement et survol illuminé. Dans la page RGB, tu peux choisir une seule couleur ou créer un dégradé avec 2, 3 ou 4 couleurs, et la barre change immédiatement. Le bouton Personnaliser NEON BAR t’amène directement au bon endroit dans les Paramètres. NEON BAR reste en mode sombre, et la barre repliée affiche proprement les icônes centrées.</p>
+<h2 id="fond-ecran">Ton fond d’écran dans NEON BAR</h2><p>Tu peux choisir ton image de fond dans les Paramètres, et elle s’applique sur les pages de NEON BAR où l’image de base est présente. Le logo et l’écran de démarrage ne changent pas. Si ton image est trop petite, NEON_BAR l’affiche proprement avec un fond flou agrandi derrière, sans la déformer. La résolution recommandée est 1920x1080, et tu peux revenir au fond galaxie par défaut quand tu veux.</p>
+<h2 id="capture-amelioree">Capture réparée et améliorée</h2><p>L’enregistrement vidéo continue maintenant quand tu changes de page, avec un aperçu en direct plus grand de ce que tu filmes. Un voyant rouge et un chronomètre sur la barre de gauche montrent qu’un enregistrement est en cours, même depuis une autre page. Les vidéos sont mieux finalisées pour s’ouvrir sans erreur dans VLC, et la galerie regroupe captures d’écran, vidéos NEON_BAR, vidéos Windows et vidéos OBS, chacune avec son étiquette.</p>
+<h2 id="obs-studio">OBS Studio contrôlé depuis NEON_BAR</h2><p>Pour une meilleure qualité, NEON_BAR peut lancer OBS Studio et le contrôler : connexion avec ton propre mot de passe WebSocket créé dans OBS, démarrage et arrêt de l’enregistrement OBS depuis la page Capture, voyant rouge et chronomètre OBS sur la barre de gauche, et vidéos OBS visibles dans la galerie. Un tutoriel intégré explique la connexion pas à pas, et un bouton permet de télécharger OBS Studio si tu ne l’as pas encore.</p>
+<h2 id="mise-a-jour">Mise à jour plus simple</h2><p>Après une mise à jour, NEON_BAR se rouvrira tout seul dans sa nouvelle version, sans avoir à le relancer à la main.</p>
+<h2 id="en-reflexion">En réflexion</h2><p><strong>Plugin Stream Deck</strong> : piloter NEON BAR depuis les boutons d’un Stream Deck, par exemple sur un second écran. Idée proposée par la communauté sur le Discord, à l’étude avec le kit de développement Elgato.</p>
+<h2 id="en-preparation">En préparation</h2><p><strong>Epic Games</strong> : les statistiques et les amis Epic arriveront dans une prochaine version. Pour l’instant, tous les jeux sont déjà ajoutés automatiquement dans la Bibliothèque.</p>
 <p>Une idée pour NEON BAR ? Propose-la dans le salon idées du <a href="discord.html">Discord</a>.</p>
 <p class="retour"><a class="btn ghost" href="index.html">← Retour à l’accueil</a> <a class="btn btn-telecharger" href="telecharger.html">Télécharger la 1.0.4</a></p></main><footer><div class="wrap"><div class="cols">
 <div class="foot-brand"><span class="logo-reflet"><img class="logo-img footer" src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="66" height="66"></span><p><strong>NEON BAR</strong> — Ton espace gaming.<br>Version actuelle : v1.0.4.</p></div>
 <nav aria-label="Pied de page"><a href="index.html">Accueil</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="discord.html">Discord</a><a href="nouveautes.html">Nouveautés</a><a href="prochainement.html">Prochainement</a><a href="telecharger.html">Télécharger</a><a href="don.html">Don</a><a href="faq.html">FAQ</a><a href="privacy.html">Confidentialité</a><a href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">Ko-fi</a></nav>
 </div><p class="fine muted">Aucune donnée n’est envoyée à l’auteur de NEON BAR : pas de serveur, pas de compte, pas de télémétrie.</p></div></footer>
 <div id="visionneuse" class="visionneuse" hidden><button class="fermer" aria-label="Fermer">✕</button><button class="precedent" aria-label="Image précédente">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="suivant" aria-label="Image suivante">›</button></div>
-<script src="script.js?v=17"></script>
+<script src="script.js?v=18"></script>
 </body>
 </html>
