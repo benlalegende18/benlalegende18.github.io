@@ -6,23 +6,23 @@ const INDEX=[
  {t:"Bibliothèque",d:"Tous les jeux détectés et ajoutés automatiquement, jaquettes SteamGridDB",u:"bibliotheque.html"},
  {t:"Performance",d:"Processeur, RAM, NVIDIA, GPU Intel estimé, réseau",u:"performance.html"},
  {t:"Musique",d:"Spotify, Deezer, YouTube Music, Apple Music, sessions gardées",u:"musique.html"},
- {t:"RGB",d:"Curseurs rouge vert bleu, profils, couleurs favorites",u:"rgb.html"},
+ {t:"RGB",d:"Barre néon couleur unie ou dégradé 2 à 4 couleurs, curseurs, profils, favoris",u:"rgb.html"},
  {t:"Audio",d:"Volume, casque, micro, niveaux en direct",u:"audio.html"},
- {t:"Capture",d:"Photo et vidéo, plein écran ou fenêtre, galerie",u:"capture.html"},
+ {t:"Capture",d:"Enregistrement continu, aperçu, voyant rouge, chronomètre, galerie unifiée, OBS",u:"capture.html"},
  {t:"Amis",d:"Amis Steam et Xbox, dernière connexion, dernier jeu, profils",u:"amis.html"},
  {t:"Stats Gaming",d:"Statistiques Steam et Xbox, succès, SteamID64, OpenXBL, Epic",u:"stats-gaming.html"},
- {t:"Paramètres",d:"Apparence, mises à jour, version, signalement de bug",u:"parametres.html"},
+ {t:"Paramètres",d:"Fond personnalisé, apparence, mises à jour, réouverture automatique, bug",u:"parametres.html"},
  {t:"Discord",d:"Salons annonces, aide, idées, report-bug, captures",u:"discord.html"},
- {t:"Prochainement",d:"Version 1.0.5 prête, sortie bientôt : barre néon, fond d’écran, Capture, OBS, Stream Deck en réflexion, Epic en préparation",u:"prochainement.html"},
-{t:"Barre néon personnalisable",d:"Dégradé 2 à 4 couleurs dans RGB, lueur, reflet, mode sombre, barre repliée",u:"prochainement.html#barre-neon-personnalisable"},
-{t:"Fond d’écran personnalisé",d:"Image de fond sur les pages NEON BAR, petites images avec fond flou, 1920x1080 recommandé",u:"prochainement.html#fond-ecran"},
-{t:"Capture réparée",d:"Enregistrement pendant le changement de page, aperçu, voyant rouge, chronomètre, VLC, galerie",u:"prochainement.html#capture-amelioree"},
-{t:"OBS Studio contrôlé depuis NEON_BAR",d:"Lancer et contrôler OBS, mot de passe WebSocket personnel, voyant rouge et chronomètre OBS",u:"prochainement.html#obs-studio"},
-{t:"Réouverture après mise à jour",d:"NEON_BAR se rouvre tout seul dans sa nouvelle version après une mise à jour",u:"prochainement.html#mise-a-jour"},
- {t:"Télécharger",d:"NEON BAR v1.0.4 pour Windows, alerte Windows",u:"telecharger.html"},
+ {t:"Prochainement",d:"Stream Deck en réflexion, Epic en préparation, version actuelle 1.0.5",u:"prochainement.html"},
+{t:"Barre néon personnalisable",d:"Dégradé 2 à 4 couleurs dans RGB, lueur, survol illuminé, mode sombre, barre repliée",u:"rgb.html#barre-neon-personnalisable"},
+{t:"Fond d’écran personnalisé",d:"Image de fond sur les pages NEON BAR, petites images avec fond flou, 1920x1080 recommandé",u:"parametres.html#fond-ecran"},
+{t:"Capture réparée",d:"Enregistrement pendant le changement de page, aperçu, voyant rouge, chronomètre, VLC, galerie",u:"capture.html#capture-amelioree"},
+{t:"OBS Studio contrôlé depuis NEON_BAR",d:"Lancer et contrôler OBS, mot de passe WebSocket personnel, voyant rouge et chronomètre OBS",u:"capture.html#obs-studio"},
+{t:"Réouverture après mise à jour",d:"NEON_BAR se rouvre tout seul dans sa nouvelle version après une mise à jour",u:"nouveautes.html#version-1-0-5"},
+ {t:"Télécharger",d:"NEON BAR v1.0.5 pour Windows, alerte Windows",u:"telecharger.html"},
  {t:"Politique de confidentialité",d:"Aucune donnée envoyée à l'auteur, clés, sessions locales",u:"privacy.html"},
  {t:"Fonctionnalités",d:"Les 10 pages de NEON BAR en cartes",u:"fonctionnalites.html"},
- {t:"Nouveautés",d:"Changements des versions 1.0.4, 1.0.3 et 1.0.2",u:"nouveautes.html"},
+ {t:"Nouveautés",d:"Changements des versions 1.0.5, 1.0.4, 1.0.3 et 1.0.2",u:"nouveautes.html"},
  {t:"Don",d:"Soutenir NEON BAR, don libre Ko-fi, gratuit",u:"don.html"},
  {t:"FAQ",d:"Questions fréquentes, aide, gratuit, données, comptes, mises à jour, bug",u:"faq.html"},
  {t:"Étiquettes des idées",d:"Tags du salon idées Discord, vote pouce",u:"discord.html#etiquettes-idees"},
@@ -115,7 +115,7 @@ if(vis){
  if(!liens.length)return;
  const fond=document.createElement('div');
  fond.className='popup-telechargement';fond.hidden=true;
- fond.innerHTML='<div class="popup-carte" role="dialog" aria-modal="true" aria-labelledby="popup-titre"><button class="popup-fermer" aria-label="Fermer">✕</button><span class="logo-reflet popup-logo"><img src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="64" height="64"></span><p class="eyebrow">NEON BAR 1.0.4</p><h2 id="popup-titre">Télécharger NEON BAR</h2><p>Gratuit pour Windows. Choisis ce que tu veux faire :</p><div class="popup-boutons"><a class="btn btn-telecharger popup-action" href="https://github.com/benlalegende18/benlalegende18.github.io/releases/latest/download/NEON_BAR_Setup.exe">⬇ Télécharger NEON BAR</a><a class="btn btn-violet popup-action" href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">☕ Soutenir sur Ko-fi</a><a class="btn ghost popup-action" href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">💬 Rejoindre le Discord</a></div><p class="popup-note">⚠️ Si Windows affiche une alerte à l’installation : « Informations complémentaires » puis « Exécuter quand même ». NEON BAR n’est pas encore signé, c’est normal pour un petit programme indépendant.</p></div>';
+ fond.innerHTML='<div class="popup-carte" role="dialog" aria-modal="true" aria-labelledby="popup-titre"><button class="popup-fermer" aria-label="Fermer">✕</button><span class="logo-reflet popup-logo"><img src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="64" height="64"></span><p class="eyebrow">NEON BAR 1.0.5</p><h2 id="popup-titre">Télécharger NEON BAR</h2><p>Gratuit pour Windows. Choisis ce que tu veux faire :</p><div class="popup-boutons"><a class="btn btn-telecharger popup-action" href="https://github.com/benlalegende18/benlalegende18.github.io/releases/latest/download/NEON_BAR_Setup.exe">⬇ Télécharger NEON BAR</a><a class="btn btn-violet popup-action" href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">☕ Soutenir sur Ko-fi</a><a class="btn ghost popup-action" href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">💬 Rejoindre le Discord</a></div><p class="popup-note">⚠️ Si Windows affiche une alerte à l’installation : « Informations complémentaires » puis « Exécuter quand même ». NEON BAR n’est pas encore signé, c’est normal pour un petit programme indépendant.</p></div>';
  document.body.appendChild(fond);
  const fermer=()=>{fond.hidden=true;};
  fond.querySelector('.popup-fermer').addEventListener('click',fermer);
