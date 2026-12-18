@@ -338,6 +338,7 @@ h1,h2,h3,p,li,a,summary{overflow-wrap:break-word}
 .prochain-statut h2{margin:0 0 14px;color:var(--carte-couleur);font-size:clamp(27px,3.8vw,36px)}
 .prochain-statut strong{color:#fff}
 .statut-reflexion{--carte-couleur:#c4b5fd;--carte-fond:rgba(167,139,250,.11)}
-.statut-preparation{--carte-couleur:#93c5fd;--carte-fond:rgba(96,165,250,.11)}
+.statut-en-cours{--carte-couleur:#f0abfc;--carte-fond:rgba(217,70,239,.10)}
+.prochain-cartes-internes{margin-top:20px}
 .prochain-idee{margin:30px 0 8px;color:#d9d0f2;text-align:center}
 @media(max-width:640px){.prochain-intro,.prochain-carte{padding:22px 20px;border-radius:17px}.pret-badge{display:block;text-align:center;padding:11px 14px}.prochain-carte p{line-height:1.75}}
