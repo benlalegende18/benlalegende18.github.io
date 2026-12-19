@@ -342,3 +342,5 @@ h1,h2,h3,p,li,a,summary{overflow-wrap:break-word}
 .prochain-cartes-internes{margin-top:20px}
 .prochain-idee{margin:30px 0 8px;color:#d9d0f2;text-align:center}
 @media(max-width:640px){.prochain-intro,.prochain-carte{padding:22px 20px;border-radius:17px}.pret-badge{display:block;text-align:center;padding:11px 14px}.prochain-carte p{line-height:1.75}}
+
+.capture-a-ajouter{border:1px dashed var(--violet);border-radius:14px;overflow:hidden;background:linear-gradient(135deg,rgba(56,189,248,.14),rgba(168,85,247,.18),rgba(236,72,153,.14));margin:0}.capture-a-ajouter>div{min-height:220px;aspect-ratio:16/10;display:grid;place-content:center;gap:10px;text-align:center;padding:28px;color:var(--txt2)}.capture-a-ajouter strong{color:#fff;font-size:22px}.capture-a-ajouter figcaption{padding:12px 16px;border-top:1px solid var(--line-soft);color:var(--txt2);font-weight:600}.detail-visual .capture-a-ajouter{margin-top:22px}
