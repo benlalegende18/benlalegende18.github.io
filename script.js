@@ -29,7 +29,7 @@ const INDEX=[
  {t:"Jeux Epic installés",d:"Bibliothèque : jeux Epic installés détectés, tous les jeux ajoutés automatiquement",u:"bibliotheque.html#jeux-epic"},
  {t:"Manettes dans les Paramètres",d:"Xbox et PS5 DualSense USB ou Bluetooth, clavier virtuel AZERTY, bouton Xbox ou PS, souris arrière et avant",u:"parametres.html#manettes"},
  {t:"Animation et fenêtre maximisée",d:"Animation néon, ouverture en grand avec barre des tâches visible, F11 et Échap, réglage Paramètres",u:"parametres.html#animation-fenetre-maximisee"},
- {t:"Tuto dans NEON BAR",d:"Page Tuto en cartes colorées, boutons Xbox et PS5 présentés séparément",u:"parametres.html#page-tuto"},
+ {t:"Tuto dans NEON BAR",d:"Page Tuto en cartes colorées, boutons Xbox et PS5 présentés séparément",u:"tuto.html"},
  {t:"Performance plus fluide",d:"Page Performance optimisée, Accueil avec processeur, carte graphique, mémoire et bouton Plus",u:"performance.html#performance-fluide"},
 {t:"Barre néon personnalisable",d:"Dégradé 2 à 4 couleurs dans RGB, lueur, survol illuminé, mode sombre, barre repliée",u:"rgb.html#barre-neon-personnalisable"},
 {t:"Fond d’écran personnalisé",d:"Image de fond sur les pages NEON BAR, petites images avec fond flou, 1920x1080 recommandé",u:"parametres.html#fond-ecran"},
