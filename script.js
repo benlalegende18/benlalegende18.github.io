@@ -55,7 +55,7 @@ const INDEX=[
  {t:"Tous mes jeux sont-ils ajoutés automatiquement ?",d:"Oui, dans la Bibliothèque, tous tes jeux sont détectés et ajoutés automatiquement, avec leurs jaquettes.",u:"faq.html#tous-mes-jeux-sont-ils-ajoutes-automatiquement"},
  {t:"Comment se font les mises à jour ?",d:"NEON BAR vérifie au démarrage et depuis les Paramètres, puis installe la nouvelle version en gardant tes réglages. Si tu es en 1.0.0 ou 1.0.1, installe la dernière version une fois par-dessus.",u:"faq.html#comment-se-font-les-mises-a-jour"},
  {t:"Windows affiche une alerte à l’installation, c’est normal ?",d:"Oui, NEON BAR n’est pas encore signé, c’est normal pour un petit programme indépendant. Clique Informations complémentaires puis Exécuter quand même.",u:"faq.html#windows-affiche-une-alerte-a-linstallation-cest-normal"},
- {t:"Comment signaler un bug ?",d:"Sur le Discord, salon report-bug, ou par mail à benlalegende18@gmail.com, avec ta version de NEON BAR et ce qui s’est passé.",u:"faq.html#comment-signaler-un-bug"},
+ {t:"Comment signaler un bug ?",d:"Sur le Discord, salon report-bug, ou par mail à neonbar.contact@gmail.com, avec ta version de NEON BAR et ce qui s’est passé.",u:"faq.html#comment-signaler-un-bug"},
  {t:"Comment proposer une idée ?",d:"Sur le Discord, salon idées, avec un tag par page et les votes.",u:"faq.html#comment-proposer-une-idee"},
  {t:"Comment trouver mon SteamID64 ?",d:"Dans Stats Gaming, le bouton Trouver mon SteamID64 t’explique et t’ouvre ton profil Steam et steamid.io.",u:"faq.html#comment-trouver-mon-steamid64"},
  {t:"Pourquoi mes statistiques Xbox passent par OpenXBL ?",d:"Parce que NEON BAR utilise OpenXBL, un service tiers, pour lire tes statistiques Xbox avec ta clé.",u:"faq.html#pourquoi-mes-statistiques-xbox-passent-par-openxbl"},
@@ -71,7 +71,7 @@ const INDEX=[
  {t:"Que montre le nouvel Accueil ?",d:"Dernier jeu lancé depuis NEON BAR, Performance, amis, capture, OBS, manette, musique, mise à jour et raccourcis.",u:"faq.html#que-montre-le-nouvel-accueil"},
  {t:"Pourquoi NEON BAR s’ouvre-t-il en grand ?",d:"Fenêtre maximisée avec barre des tâches et boutons visibles, F11 ou Échap, désactivable dans les Paramètres.",u:"faq.html#pourquoi-neon-bar-souvre-t-il-en-grand"},
  {t:"Puis-je soutenir NEON BAR ?",d:"Oui, avec un don libre sur Ko-fi, voir la page Don. NEON BAR reste gratuit.",u:"faq.html#puis-je-soutenir-neon-bar"},
- {t:"Où poser une question ?",d:"Sur le Discord, salon aide, ou par mail à benlalegende18@gmail.com.",u:"faq.html#ou-poser-une-question"},
+ {t:"Où poser une question ?",d:"Sur le Discord, salon aide, ou par mail à neonbar.contact@gmail.com.",u:"faq.html#ou-poser-une-question"},
 ];
 const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 const input=document.getElementById("recherche"),box=document.getElementById("resultats");
