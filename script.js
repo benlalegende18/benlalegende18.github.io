@@ -12,6 +12,7 @@ const INDEX=[
  {t:"Amis",d:"Amis Steam, Xbox et Epic, en ligne, dernière connexion, dernier jeu, profils",u:"amis.html#amis-epic"},
  {t:"Stats Gaming",d:"Statistiques Steam et Xbox, profil officiel Epic avec succès et XP, SteamID64, OpenXBL",u:"stats-gaming.html#epic-games"},
  {t:"Paramètres",d:"Manettes Xbox et PS5, fenêtre maximisée, Xbox Game Bar, Tuto, fond personnalisé, apparence et mises à jour",u:"parametres.html#manettes"},
+ {t:"Rejoignez-nous",d:"Site, Instagram @neonbar_officiel, YouTube @neonbar_officiel, Discord, WhatsApp, Ko-fi et e-mail neonbar.contact@gmail.com",u:"index.html#rejoignez-nous"},
  {t:"Discord",d:"Salons annonces, aide, idées, report-bug, captures",u:"discord.html"},
  {t:"Prochainement",d:"Version 1.1.0 disponible, Plugin Stream Deck et Profil NEON BAR en réflexion",u:"prochainement.html"},
  {t:"Version 1.1.0 disponible",d:"Epic Games, manettes Xbox et PS5, nouvel Accueil, OBS complet, animation de lancement et page Tuto",u:"prochainement.html#version-1-1-0-disponible"},

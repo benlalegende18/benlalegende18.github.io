@@ -344,3 +344,17 @@ h1,h2,h3,p,li,a,summary{overflow-wrap:break-word}
 @media(max-width:640px){.prochain-intro,.prochain-carte{padding:22px 20px;border-radius:17px}.pret-badge{display:block;text-align:center;padding:11px 14px}.prochain-carte p{line-height:1.75}}
 
 .capture-a-ajouter{border:1px dashed var(--violet);border-radius:14px;overflow:hidden;background:linear-gradient(135deg,rgba(56,189,248,.14),rgba(168,85,247,.18),rgba(236,72,153,.14));margin:0}.capture-a-ajouter>div{min-height:220px;aspect-ratio:16/10;display:grid;place-content:center;gap:10px;text-align:center;padding:28px;color:var(--txt2)}.capture-a-ajouter strong{color:#fff;font-size:22px}.capture-a-ajouter figcaption{padding:12px 16px;border-top:1px solid var(--line-soft);color:var(--txt2);font-weight:600}.detail-visual .capture-a-ajouter{margin-top:22px}
+
+/* Rejoignez-nous : réseaux officiels NEON BAR */
+.rejoindre{scroll-margin-top:110px;text-align:center}
+.rejoindre-intro{max-width:760px;margin:0 auto 34px;color:var(--txt2);font-size:clamp(19px,2.2vw,22px)}
+.rejoindre-boutons{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr));gap:18px;text-align:left}
+.rejoindre-bouton{--reseau:#a855f7;display:flex;align-items:center;gap:16px;min-height:92px;padding:18px 20px;border:1px solid var(--reseau);border-radius:20px;background:linear-gradient(145deg,color-mix(in srgb,var(--reseau) 16%,transparent),rgba(18,12,42,.9) 62%);color:var(--txt);text-decoration:none;box-shadow:0 14px 34px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.07);transition:transform .18s,box-shadow .18s,border-color .18s}
+.rejoindre-bouton:hover,.rejoindre-bouton:focus-visible{transform:translateY(-3px);box-shadow:0 18px 42px rgba(0,0,0,.38),0 0 24px color-mix(in srgb,var(--reseau) 55%,transparent);outline:none}
+.rejoindre-bouton strong,.rejoindre-bouton small{display:block;overflow-wrap:anywhere}
+.rejoindre-bouton strong{font-size:21px;line-height:1.2}
+.rejoindre-bouton small{margin-top:4px;color:var(--txt2);font-size:16.5px;line-height:1.35}
+.rejoindre-icone{display:grid;place-items:center;flex:none;width:54px;height:54px;border:1px solid var(--reseau);border-radius:16px;background:rgba(8,5,26,.72);color:var(--reseau);font-size:28px;font-weight:900;box-shadow:0 0 18px color-mix(in srgb,var(--reseau) 45%,transparent)}
+.rejoindre-fleche{margin-left:auto;color:var(--reseau);font-size:28px;font-weight:900}
+.rejoindre-site{--reseau:#38bdf8}.rejoindre-instagram{--reseau:#e879f9}.rejoindre-youtube{--reseau:#fb7185}.rejoindre-discord{--reseau:#818cf8}.rejoindre-whatsapp{--reseau:#4ade80}.rejoindre-kofi{--reseau:#fbbf24}.rejoindre-mail{--reseau:#22d3ee}
+@media(max-width:560px){.rejoindre-boutons{gap:13px}.rejoindre-bouton{min-height:84px;padding:16px;border-radius:17px}.rejoindre-icone{width:48px;height:48px;border-radius:14px;font-size:24px}.rejoindre-bouton strong{font-size:19px}.rejoindre-bouton small{font-size:15.5px}}
