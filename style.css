@@ -355,6 +355,7 @@ h1,h2,h3,p,li,a,summary{overflow-wrap:break-word}
 .rejoindre-bouton strong{font-size:21px;line-height:1.2}
 .rejoindre-bouton small{margin-top:4px;color:var(--txt2);font-size:16.5px;line-height:1.35}
 .rejoindre-icone{display:grid;place-items:center;flex:none;width:54px;height:54px;border:1px solid var(--reseau);border-radius:16px;background:rgba(8,5,26,.72);color:var(--reseau);font-size:28px;font-weight:900;box-shadow:0 0 18px color-mix(in srgb,var(--reseau) 45%,transparent)}
+.rejoindre-logo{display:block;width:42px;height:42px;object-fit:contain}
 .rejoindre-fleche{margin-left:auto;color:var(--reseau);font-size:28px;font-weight:900}
 .rejoindre-site{--reseau:#38bdf8}.rejoindre-instagram{--reseau:#e879f9}.rejoindre-youtube{--reseau:#fb7185}.rejoindre-discord{--reseau:#818cf8}.rejoindre-whatsapp{--reseau:#4ade80}.rejoindre-kofi{--reseau:#fbbf24}.rejoindre-mail{--reseau:#22d3ee}
 @media(max-width:560px){.rejoindre-boutons{gap:13px}.rejoindre-bouton{min-height:84px;padding:16px;border-radius:17px}.rejoindre-icone{width:48px;height:48px;border-radius:14px;font-size:24px}.rejoindre-bouton strong{font-size:19px}.rejoindre-bouton small{font-size:15.5px}}
