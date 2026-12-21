@@ -13,4 +13,4 @@ STRUCTURE
 
 MAINTENANCE
 - Nouvelle page : ajouter son entrée dans INDEX de script.js et dans sitemap.xml.
-- Version affichée : v1.2.0, téléchargement via releases/latest.
+- Version affichée : v1.2.1, téléchargement via releases/latest.

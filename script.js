@@ -14,7 +14,7 @@ const INDEX=[
  {t:"Paramètres",d:"Manettes Xbox et PS5, fenêtre maximisée, Xbox Game Bar, Tuto, fond personnalisé, apparence et mises à jour",u:"parametres.html#manettes"},
  {t:"Rejoignez-nous",d:"Site, Instagram @neonbar_officiel, YouTube @neonbar_officiel, Discord, WhatsApp, Ko-fi et e-mail neonbar.contact@gmail.com",u:"index.html#rejoignez-nous"},
  {t:"Discord",d:"Salons annonces, aide, idées, report-bug, captures",u:"discord.html"},
- {t:"Prochainement",d:"Version actuelle 1.2.0. Plugin Stream Deck en réflexion",u:"prochainement.html"},
+ {t:"Prochainement",d:"Version actuelle 1.2.1. Plugin Stream Deck en réflexion",u:"prochainement.html"},
  {t:"Version 1.1.0 disponible",d:"Epic Games, manettes Xbox et PS5, nouvel Accueil, OBS complet, animation de lancement et page Tuto",u:"nouveautes.html#version-1-1-0"},
  {t:"Epic Games",d:"Disponible en 1.1.0 : compte Epic relié, profil officiel avec succès et XP, amis Epic et jeux installés détectés",u:"nouveautes.html#epic-games-1-1-0"},
  {t:"Manettes Xbox et PS5",d:"Disponible en 1.1.0 : Xbox ou PS5 DualSense USB ou Bluetooth, clavier virtuel AZERTY, navigateurs intégrés, petits bruits libres de droits, bouton Xbox ou PS",u:"nouveautes.html#manettes-1-1-0"},
@@ -26,6 +26,11 @@ const INDEX=[
  {t:"Page Tuto",d:"Disponible en 1.1.0 : cartes colorées adaptées à l’écran, boutons Xbox et PS5 présentés séparément",u:"nouveautes.html#page-tuto-1-1-0"},
  {t:"Xbox Game Bar désactivable",d:"Disponible en 1.1.0 : option réversible dans Paramètres, sans droit administrateur",u:"nouveautes.html#xbox-game-bar-1-1-0"},
  {t:"Plugin Stream Deck",d:"En réflexion : piloter NEON BAR depuis un Stream Deck",u:"prochainement.html#plugin-stream-deck"},
+ {t:"Version 1.2.1 disponible",d:"Correctifs amis Steam, temps de jeu Xbox, premier chargement des succès et pochettes portrait",u:"nouveautes.html#version-1-2-1"},
+ {t:"Correctifs 1.2.1",d:"Amis Steam 401, temps Xbox absurde, succès forcés avec progression, pochettes paysage recadrées en portrait, Cities Skylines II",u:"nouveautes.html#correctifs-1-2-1"},
+ {t:"Amis Steam refusés",d:"Correctif 1.2.1 : clé Steam refusée ou liste d’amis privée, message précis sans afficher la clé",u:"nouveautes.html#amis-steam-1-2-1"},
+ {t:"Temps de jeu Xbox",d:"Correctif 1.2.1 : valeurs absurdes rejetées, temps par jeu et total dans la bonne unité",u:"nouveautes.html#temps-xbox-1-2-1"},
+ {t:"Pochettes portrait",d:"Correctif 1.2.1 : images paysage recadrées en portrait centré sans déformation, pochettes manquantes",u:"nouveautes.html#pochettes-1-2-1"},
  {t:"Profil NEON BAR",d:"Disponible en 1.2.0 : pseudo, photo, niveau, score, progression, Steam et Xbox automatiques, 53 badges avec icônes et points bonus, objectifs, historique et carte joueur",u:"nouveautes.html#profil-neon-bar-1-2-0"},
  {t:"Version 1.2.0 disponible",d:"Profil et 53 badges, page Manette personnalisable Xbox et PS5, Accueil enrichi, démarrage plus rapide, Stats Xbox protégées et correctifs",u:"nouveautes.html#version-1-2-0"},
  {t:"Page Manette",d:"Disponible en 1.2.0 : tout personnaliser Xbox et PS5, profils de boutons, vibrations, sticks, sons, batterie, test des boutons, Menu rapide : bouton Xbox/bouton PS",u:"nouveautes.html#page-manette-1-2-0"},
@@ -43,10 +48,10 @@ const INDEX=[
 {t:"Capture réparée",d:"Enregistrement pendant le changement de page, aperçu, voyant rouge, chronomètre, VLC, galerie",u:"capture.html#capture-amelioree"},
 {t:"OBS Studio contrôlé depuis NEON_BAR",d:"OBS complet : scènes, sources, audio, direct, enregistrement, replay, caméra virtuelle, profils, collections et aperçu en direct",u:"nouveautes.html#obs-complet-1-1-0"},
 {t:"Réouverture après mise à jour",d:"NEON_BAR se rouvre tout seul dans sa nouvelle version après une mise à jour",u:"nouveautes.html#version-1-0-5"},
- {t:"Télécharger",d:"NEON BAR v1.2.0 pour Windows, alerte Windows",u:"telecharger.html"},
+ {t:"Télécharger",d:"NEON BAR v1.2.1 pour Windows, alerte Windows",u:"telecharger.html"},
  {t:"Politique de confidentialité",d:"Aucune donnée envoyée à l'auteur, Epic, OBS, manettes, clés et sessions locales, 19 décembre 2026",u:"privacy.html"},
  {t:"Fonctionnalités",d:"Les 13 pages de NEON BAR en cartes, dont le Profil et ses badges, la page Manette, Epic, OBS complet et Tuto",u:"fonctionnalites.html"},
- {t:"Nouveautés",d:"Changements des versions 1.2.0, 1.1.0, 1.0.5, 1.0.4, 1.0.3 et 1.0.2",u:"nouveautes.html"},
+ {t:"Nouveautés",d:"Changements des versions 1.2.1, 1.2.0, 1.1.0, 1.0.5, 1.0.4, 1.0.3 et 1.0.2",u:"nouveautes.html"},
  {t:"Don",d:"Soutenir NEON BAR, don libre Ko-fi, gratuit",u:"don.html"},
  {t:"FAQ",d:"Questions fréquentes, aide, gratuit, données, comptes, mises à jour, bug",u:"faq.html"},
  {t:"Étiquettes des idées",d:"Tags du salon idées Discord, vote pouce",u:"discord.html#etiquettes-idees"},
@@ -144,7 +149,7 @@ if(vis){
  if(!liens.length)return;
  const fond=document.createElement('div');
  fond.className='popup-telechargement';fond.hidden=true;
- fond.innerHTML='<div class="popup-carte" role="dialog" aria-modal="true" aria-labelledby="popup-titre"><button class="popup-fermer" aria-label="Fermer">✕</button><span class="logo-reflet popup-logo"><img src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="64" height="64"></span><p class="eyebrow">NEON BAR 1.2.0</p><h2 id="popup-titre">Télécharger NEON BAR</h2><p>Gratuit pour Windows. Choisis ce que tu veux faire :</p><div class="popup-boutons"><a class="btn btn-telecharger popup-action" href="https://github.com/benlalegende18/benlalegende18.github.io/releases/latest/download/NEON_BAR_Setup.exe">⬇ Télécharger NEON BAR</a><a class="btn btn-violet popup-action" href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">☕ Soutenir sur Ko-fi</a><a class="btn ghost popup-action" href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">💬 Rejoindre le Discord</a></div><p class="popup-note">⚠️ Si Windows affiche une alerte à l’installation : « Informations complémentaires » puis « Exécuter quand même ». NEON BAR n’est pas encore signé, c’est normal pour un petit programme indépendant.</p></div>';
+ fond.innerHTML='<div class="popup-carte" role="dialog" aria-modal="true" aria-labelledby="popup-titre"><button class="popup-fermer" aria-label="Fermer">✕</button><span class="logo-reflet popup-logo"><img src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="64" height="64"></span><p class="eyebrow">NEON BAR 1.2.1</p><h2 id="popup-titre">Télécharger NEON BAR</h2><p>Gratuit pour Windows. Choisis ce que tu veux faire :</p><div class="popup-boutons"><a class="btn btn-telecharger popup-action" href="https://github.com/benlalegende18/benlalegende18.github.io/releases/latest/download/NEON_BAR_Setup.exe">⬇ Télécharger NEON BAR</a><a class="btn btn-violet popup-action" href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">☕ Soutenir sur Ko-fi</a><a class="btn ghost popup-action" href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">💬 Rejoindre le Discord</a></div><p class="popup-note">⚠️ Si Windows affiche une alerte à l’installation : « Informations complémentaires » puis « Exécuter quand même ». NEON BAR n’est pas encore signé, c’est normal pour un petit programme indépendant.</p></div>';
  document.body.appendChild(fond);
  const fermer=()=>{fond.hidden=true;};
  fond.querySelector('.popup-fermer').addEventListener('click',fermer);
