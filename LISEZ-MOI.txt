@@ -5,7 +5,7 @@ STRUCTURE
 - accueil-app.html, bibliotheque.html, performance.html, musique.html, rgb.html,
   audio.html, capture.html, amis.html, stats-gaming.html, parametres.html :
   une page par fonctionnalité de l'application
-- fonctionnalites.html : grille des 11 pages ; nouveautes.html : versions
+- fonctionnalites.html : grille des 13 pages ; nouveautes.html : versions
 - discord.html, prochainement.html, telecharger.html (avec FAQ), privacy.html
 - style.css, script.js : design néon, recherche du site, visionneuse d'images
 - assets/ : captures réelles de l'application, allégées, noms en minuscules avec tirets
@@ -13,4 +13,4 @@ STRUCTURE
 
 MAINTENANCE
 - Nouvelle page : ajouter son entrée dans INDEX de script.js et dans sitemap.xml.
-- Version affichée : v1.1.0, téléchargement via releases/latest.
+- Version affichée : v1.2.0, téléchargement via releases/latest.
