@@ -15,7 +15,7 @@ const INDEX=[
  {t:"Rejoignez-nous",d:"Site, Instagram @neonbar_officiel, YouTube @neonbar_officiel, Discord, WhatsApp, Ko-fi et e-mail neonbar.contact@gmail.com",u:"index.html#rejoignez-nous"},
  {t:"Discord",d:"Salons annonces, aide, idées, report-bug, captures",u:"discord.html"},
  {t:"Prochainement",d:"NEON BAR 1.2.0 prêt, sortie bientôt : Profil et badges, Accueil enrichi, démarrage plus rapide, Stats Xbox protégées. Plugin Stream Deck en réflexion",u:"prochainement.html"},
- {t:"Version 1.1.0 disponible",d:"Epic Games, manettes Xbox et PS5, nouvel Accueil, OBS complet, animation de lancement et page Tuto",u:"prochainement.html#version-1-1-0-disponible"},
+ {t:"Version 1.1.0 disponible",d:"Epic Games, manettes Xbox et PS5, nouvel Accueil, OBS complet, animation de lancement et page Tuto",u:"nouveautes.html#version-1-1-0"},
  {t:"Epic Games",d:"Disponible en 1.1.0 : compte Epic relié, profil officiel avec succès et XP, amis Epic et jeux installés détectés",u:"nouveautes.html#epic-games-1-1-0"},
  {t:"Manettes Xbox et PS5",d:"Disponible en 1.1.0 : Xbox ou PS5 DualSense USB ou Bluetooth, clavier virtuel AZERTY, navigateurs intégrés, petits bruits libres de droits, bouton Xbox ou PS",u:"nouveautes.html#manettes-1-1-0"},
  {t:"Nouvel Accueil",d:"Disponible en 1.1.0 : dernier jeu lancé depuis NEON BAR, Performance, amis, capture cliquable, OBS, manette et batterie, musique et raccourcis",u:"nouveautes.html#nouvel-accueil-1-1-0"},
