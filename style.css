@@ -361,7 +361,7 @@ h1,h2,h3,p,li,a,summary{overflow-wrap:break-word}
 @media(max-width:560px){.rejoindre-boutons{gap:13px}.rejoindre-bouton{min-height:84px;padding:16px;border-radius:17px}.rejoindre-icone{width:48px;height:48px;border-radius:14px;font-size:24px}.rejoindre-bouton strong{font-size:19px}.rejoindre-bouton small{font-size:15.5px}}
 
 /* Bandeau bug en cours — vidéo Windows */
-.bandeau-bug{position:relative;z-index:70;padding:12px clamp(16px,3vw,42px);text-align:center;color:#fff7ed;background:linear-gradient(92deg,#7c2d12,#be123c 42%,#7e22ce);border-bottom:2px solid #fbbf24;box-shadow:0 8px 28px rgba(190,18,60,.35);font-size:clamp(16px,1.6vw,19px);line-height:1.45}
-.bandeau-bug strong{color:#fde68a;text-transform:uppercase;letter-spacing:.02em}
-.bandeau-bug a{color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
-@media(max-width:640px){.bandeau-bug{padding:11px 14px;font-size:16px}.bandeau-bug a{display:inline-block;margin-top:2px}}
+.bandeau-bug{position:relative;z-index:70;padding:6px clamp(14px,3vw,36px);text-align:center;color:#cfc8ec;background:linear-gradient(92deg,rgba(10,18,52,.88),rgba(42,16,72,.88) 55%,rgba(58,12,58,.82));border-bottom:1px solid rgba(217,70,239,.32);box-shadow:0 3px 14px rgba(76,29,149,.18);font-size:clamp(13px,1.15vw,14px);line-height:1.35}
+.bandeau-bug strong{color:#f0abfc;font-weight:700}
+.bandeau-bug a{color:#67e8f9;font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+@media(max-width:640px){.bandeau-bug{padding:6px 12px;font-size:13px}.bandeau-bug a{display:inline-block;margin-top:2px}}
