@@ -14,7 +14,7 @@ const INDEX=[
  {t:"Paramètres",d:"Manettes Xbox et PS5, fenêtre maximisée, Xbox Game Bar, Tuto, fond personnalisé, apparence et mises à jour",u:"parametres.html#manettes"},
  {t:"Rejoignez-nous",d:"Site, Instagram @neonbar_officiel, YouTube @neonbar_officiel, Discord, WhatsApp, Ko-fi et e-mail neonbar.contact@gmail.com",u:"index.html#rejoignez-nous"},
  {t:"Discord",d:"Salons annonces, aide, idées, report-bug, captures",u:"discord.html"},
- {t:"Prochainement",d:"Version actuelle 1.2.1. Corrections en préparation : vibrations PS5, Epic sans EOS, Epic direct. Plugin Stream Deck en réflexion",u:"prochainement.html"},
+ {t:"Prochainement",d:"Version actuelle 1.2.2. Epic direct sans EOS, vibrations PS5, pochettes portrait. Plugin Stream Deck en réflexion",u:"prochainement.html"},
  {t:"Version 1.1.0 disponible",d:"Epic Games, manettes Xbox et PS5, nouvel Accueil, OBS complet, animation de lancement et page Tuto",u:"nouveautes.html#version-1-1-0"},
  {t:"Epic Games",d:"Disponible en 1.1.0 : compte Epic relié, profil officiel avec succès et XP, amis Epic et jeux installés détectés",u:"nouveautes.html#epic-games-1-1-0"},
  {t:"Manettes Xbox et PS5",d:"Disponible en 1.1.0 : Xbox ou PS5 DualSense USB ou Bluetooth, clavier virtuel AZERTY, navigateurs intégrés, petits bruits libres de droits, bouton Xbox ou PS",u:"nouveautes.html#manettes-1-1-0"},
@@ -26,6 +26,12 @@ const INDEX=[
  {t:"Page Tuto",d:"Disponible en 1.1.0 : cartes colorées adaptées à l’écran, boutons Xbox et PS5 présentés séparément",u:"nouveautes.html#page-tuto-1-1-0"},
  {t:"Xbox Game Bar désactivable",d:"Disponible en 1.1.0 : option réversible dans Paramètres, sans droit administrateur",u:"nouveautes.html#xbox-game-bar-1-1-0"},
  {t:"Plugin Stream Deck",d:"En réflexion : piloter NEON BAR depuis un Stream Deck",u:"prochainement.html#plugin-stream-deck"},
+ {t:"Version 1.2.2 disponible",d:"Epic direct sans EOS, vibrations PS5, menu rapide manette, pochettes portrait, Accueil sans barres noires, lancement des jeux et Capture plus compatible",u:"nouveautes.html#version-1-2-2"},
+ {t:"Epic direct sans EOS",d:"Correctif 1.2.2 : associer son profil Epic en un clic, Stats profil succès XP direct, Amis directs, session gardée, sans store",u:"nouveautes.html#epic-direct-1-2-2"},
+ {t:"Vibrations PS5 DualSense",d:"Correctif 1.2.2 : vibrations courtes avec arrêt propre, menu rapide et profil manette navigables",u:"nouveautes.html#vibrations-ps5-1-2-2"},
+ {t:"Pochettes portrait 1.2.2",d:"Vraies pochettes portrait dans la Bibliothèque, Continuer à jouer sans barres noires sur l’Accueil",u:"nouveautes.html#pochettes-1-2-2"},
+ {t:"Lancement des jeux",d:"Message immédiat au clic Jouer : certains jeux peuvent prendre du temps à se lancer, c’est normal, anti double clic",u:"nouveautes.html#lancement-jeux-1-2-2"},
+ {t:"Capture plus compatible",d:"Modes compatible et secours automatiques si l’enregistrement normal ne démarre pas sur le PC",u:"nouveautes.html#capture-1-2-2"},
  {t:"Version 1.2.1 disponible",d:"Correctifs amis Steam, temps de jeu Xbox, premier chargement des succès et pochettes portrait",u:"nouveautes.html#version-1-2-1"},
  {t:"Correctifs 1.2.1",d:"Amis Steam 401, temps Xbox absurde, succès forcés avec progression, pochettes paysage recadrées en portrait, Cities Skylines II",u:"nouveautes.html#correctifs-1-2-1"},
  {t:"Amis Steam refusés",d:"Correctif 1.2.1 : clé Steam refusée ou liste d’amis privée, message précis sans afficher la clé",u:"nouveautes.html#amis-steam-1-2-1"},
@@ -38,7 +44,6 @@ const INDEX=[
  {t:"Carte joueur",d:"Carte joueur NEON BAR à télécharger et partager : niveau, score, badges, Steam et Xbox, aperçu zoomable",u:"profil.html#carte-joueur"},
  {t:"Vibrations manette",d:"Intensité des vibrations et événements : badge, niveau, ami en ligne, capture, jeu lancé",u:"manette.html#vibrations"},
  {t:"Profils manette",d:"3 profils Défaut Capture Confort, 8 actions remappables, conflits échangés tout seuls",u:"manette.html#profils"},
- {t:"Corrections en préparation",d:"Vibrations PS5 DualSense, retrait complet d’EOS, Amis et Stats Epic directs sans store, connexion gardée",u:"prochainement.html#corrections-en-preparation"},
  {t:"Correctifs 1.2.0",d:"Pochettes sans clé SteamGridDB, noms de jeux, amis Steam, retour Epic, captures récentes, vidéo, OBS image noire, infos conservées après redémarrage",u:"nouveautes.html#correctifs-1-2-0"},
  {t:"Accueil enrichi",d:"Disponible en 1.2.0 : Profil et badges gagnés sur l’Accueil, couleurs RGB, synchronisation automatique",u:"accueil-app.html#nouvel-accueil"},
  {t:"Démarrage plus rapide",d:"Disponible en 1.2.0 : pages préparées en arrière-plan, informations déjà affichées",u:"nouveautes.html#demarrage-plus-rapide-1-2-0"},
@@ -53,10 +58,10 @@ const INDEX=[
 {t:"Capture réparée",d:"Enregistrement pendant le changement de page, aperçu, voyant rouge, chronomètre, VLC, galerie",u:"capture.html#capture-amelioree"},
 {t:"OBS Studio contrôlé depuis NEON_BAR",d:"OBS complet : scènes, sources, audio, direct, enregistrement, replay, caméra virtuelle, profils, collections et aperçu en direct",u:"nouveautes.html#obs-complet-1-1-0"},
 {t:"Réouverture après mise à jour",d:"NEON_BAR se rouvre tout seul dans sa nouvelle version après une mise à jour",u:"nouveautes.html#version-1-0-5"},
- {t:"Télécharger",d:"NEON BAR v1.2.1 pour Windows, alerte Windows",u:"telecharger.html"},
- {t:"Politique de confidentialité",d:"Aucune donnée envoyée à l'auteur, Epic, OBS, manettes, clés et sessions locales, 19 décembre 2026",u:"privacy.html"},
+ {t:"Télécharger",d:"NEON BAR v1.2.2 pour Windows, alerte Windows",u:"telecharger.html"},
+ {t:"Politique de confidentialité",d:"Aucune donnée envoyée à l'auteur, Epic, OBS, manettes, clés et sessions locales, 22 décembre 2026",u:"privacy.html"},
  {t:"Fonctionnalités",d:"Les 13 pages de NEON BAR en cartes, dont le Profil et ses badges, la page Manette, Epic, OBS complet et Tuto",u:"fonctionnalites.html"},
- {t:"Nouveautés",d:"Changements des versions 1.2.1, 1.2.0, 1.1.0, 1.0.5, 1.0.4, 1.0.3 et 1.0.2",u:"nouveautes.html"},
+ {t:"Nouveautés",d:"Changements des versions 1.2.2, 1.2.1, 1.2.0, 1.1.0, 1.0.5, 1.0.4, 1.0.3 et 1.0.2",u:"nouveautes.html"},
  {t:"Don",d:"Soutenir NEON BAR, don libre Ko-fi, gratuit",u:"don.html"},
  {t:"FAQ",d:"Questions fréquentes, aide, gratuit, données, comptes, mises à jour, bug",u:"faq.html"},
  {t:"Étiquettes des idées",d:"Tags du salon idées Discord, vote pouce",u:"discord.html#etiquettes-idees"},
@@ -67,7 +72,7 @@ const INDEX=[
  {t:"NEON BAR est-il gratuit ?",d:"Oui, toutes les pages sont disponibles, sans compte à créer chez l’auteur.",u:"faq.html#neon-bar-est-il-gratuit"},
  {t:"Sur quel Windows fonctionne NEON BAR ?",d:"Windows 10 et 11.",u:"faq.html#sur-quel-windows-fonctionne-neon-bar"},
  {t:"Mes données sont-elles envoyées quelque part ?",d:"Aucune donnée envoyée à l’auteur, pas de serveur de l’auteur ni de télémétrie, échanges directs avec Steam, Xbox, Epic, OBS ou musique.",u:"faq.html#mes-donnees-sont-elles-envoyees-quelque-part"},
- {t:"Quels comptes puis-je connecter ?",d:"Steam, Xbox et Epic Games. Steam et Xbox utilisent tes propres clés gratuites. Epic se relie par le portail officiel Epic.",u:"faq.html#quels-comptes-puis-je-connecter"},
+ {t:"Quels comptes puis-je connecter ?",d:"Steam, Xbox et Epic Games. Steam et Xbox utilisent tes propres clés gratuites. Epic se connecte dans la page officielle intégrée, profil associé en un clic, session gardée.",u:"faq.html#quels-comptes-puis-je-connecter"},
  {t:"Tous mes jeux sont-ils ajoutés automatiquement ?",d:"Oui, dans la Bibliothèque, tous tes jeux sont détectés et ajoutés automatiquement, avec leurs jaquettes.",u:"faq.html#tous-mes-jeux-sont-ils-ajoutes-automatiquement"},
  {t:"Comment se font les mises à jour ?",d:"NEON BAR vérifie au démarrage et depuis les Paramètres, puis installe la nouvelle version en gardant tes réglages. Si tu es en 1.0.0 ou 1.0.1, installe la dernière version une fois par-dessus.",u:"faq.html#comment-se-font-les-mises-a-jour"},
  {t:"Windows affiche une alerte à l’installation, c’est normal ?",d:"Oui, NEON BAR n’est pas encore signé, c’est normal pour un petit programme indépendant. Clique Informations complémentaires puis Exécuter quand même.",u:"faq.html#windows-affiche-une-alerte-a-linstallation-cest-normal"},
@@ -80,7 +85,7 @@ const INDEX=[
  {t:"Où sont gardées mes clés API ?",d:"Clés Steam, Xbox et SteamGridDB et mot de passe OBS dans le coffre d’identifiants Windows.",u:"faq.html#ou-sont-gardees-mes-cles-api"},
  {t:"Comment supprimer mes données NEON BAR ?",d:"Déconnecte tes comptes, désinstalle NEON BAR, supprime AppData et retire les entrées du Gestionnaire d’identifiants Windows.",u:"faq.html#comment-supprimer-mes-donnees-neon-bar"},
  {t:"Le Stream Deck est-il prévu ?",d:"C’est en réflexion, idée proposée par la communauté sur le Discord.",u:"faq.html#le-stream-deck-est-il-prevu"},
- {t:"Comment fonctionne Epic Games dans NEON BAR ?",d:"Portail officiel Epic, session locale, jeux installés, profil officiel avec succès et XP, amis Epic, pages officielles Epic et kit EOS.",u:"faq.html#comment-fonctionne-epic-games-dans-neon-bar"},
+ {t:"Comment fonctionne Epic Games dans NEON BAR ?",d:"Page officielle Epic intégrée, profil associé en un clic, session locale gardée, jeux installés, profil succès et XP direct, amis directs, sans EOS ni store.",u:"faq.html#comment-fonctionne-epic-games-dans-neon-bar"},
  {t:"Quelles manettes sont compatibles ?",d:"Manettes Xbox et PS5 DualSense en USB ou Bluetooth, clavier virtuel AZERTY, captures et navigateurs intégrés.",u:"faq.html#quelles-manettes-sont-compatibles"},
  {t:"Le bouton Xbox ou PS peut-il rouvrir NEON BAR ?",d:"Oui depuis l’arrière-plan, avec animation. Xbox Game Bar désactivable de façon réversible dans les Paramètres.",u:"faq.html#le-bouton-xbox-ou-ps-peut-il-rouvrir-neon-bar"},
  {t:"Que peut contrôler NEON BAR dans OBS Studio ?",d:"Scènes, sources, audio, direct, enregistrement, pause, replay, caméra virtuelle, profils, collections et aperçu OBS.",u:"faq.html#que-peut-controler-neon-bar-dans-obs-studio"},
@@ -154,7 +159,7 @@ if(vis){
  if(!liens.length)return;
  const fond=document.createElement('div');
  fond.className='popup-telechargement';fond.hidden=true;
- fond.innerHTML='<div class="popup-carte" role="dialog" aria-modal="true" aria-labelledby="popup-titre"><button class="popup-fermer" aria-label="Fermer">✕</button><span class="logo-reflet popup-logo"><img src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="64" height="64"></span><p class="eyebrow">NEON BAR 1.2.1</p><h2 id="popup-titre">Télécharger NEON BAR</h2><p>Gratuit pour Windows. Choisis ce que tu veux faire :</p><div class="popup-boutons"><a class="btn btn-telecharger popup-action" href="https://github.com/benlalegende18/benlalegende18.github.io/releases/latest/download/NEON_BAR_Setup.exe">⬇ Télécharger NEON BAR</a><a class="btn btn-violet popup-action" href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">☕ Soutenir sur Ko-fi</a><a class="btn ghost popup-action" href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">💬 Rejoindre le Discord</a></div><p class="popup-note">⚠️ Si Windows affiche une alerte à l’installation : « Informations complémentaires » puis « Exécuter quand même ». NEON BAR n’est pas encore signé, c’est normal pour un petit programme indépendant.</p></div>';
+ fond.innerHTML='<div class="popup-carte" role="dialog" aria-modal="true" aria-labelledby="popup-titre"><button class="popup-fermer" aria-label="Fermer">✕</button><span class="logo-reflet popup-logo"><img src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="64" height="64"></span><p class="eyebrow">NEON BAR 1.2.2</p><h2 id="popup-titre">Télécharger NEON BAR</h2><p>Gratuit pour Windows. Choisis ce que tu veux faire :</p><div class="popup-boutons"><a class="btn btn-telecharger popup-action" href="https://github.com/benlalegende18/benlalegende18.github.io/releases/latest/download/NEON_BAR_Setup.exe">⬇ Télécharger NEON BAR</a><a class="btn btn-violet popup-action" href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">☕ Soutenir sur Ko-fi</a><a class="btn ghost popup-action" href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">💬 Rejoindre le Discord</a></div><p class="popup-note">⚠️ Si Windows affiche une alerte à l’installation : « Informations complémentaires » puis « Exécuter quand même ». NEON BAR n’est pas encore signé, c’est normal pour un petit programme indépendant.</p></div>';
  document.body.appendChild(fond);
  const fermer=()=>{fond.hidden=true;};
  fond.querySelector('.popup-fermer').addEventListener('click',fermer);
