@@ -13,6 +13,7 @@ const INDEX=[
  {t:"Stats Gaming",d:"Statistiques Steam et Xbox, profil officiel Epic avec succès et XP, SteamID64, OpenXBL",u:"stats-gaming.html#epic-games"},
  {t:"Paramètres",d:"Manettes Xbox et PS5, fenêtre maximisée, Xbox Game Bar, Tuto, fond personnalisé, apparence et mises à jour",u:"parametres.html#manettes"},
  {t:"Rejoignez-nous",d:"Site, Instagram @neonbar_officiel, YouTube @neonbar_officiel, Discord, WhatsApp, Ko-fi et e-mail neonbar.contact@gmail.com",u:"index.html#rejoignez-nous"},
+ {t:"Partenaires",d:"AXOR serveur Minecraft Curvexio partenaire",u:"partenaires.html"},
  {t:"Discord",d:"Salons annonces, aide, idées, report-bug, captures",u:"discord.html"},
  {t:"Prochainement",d:"Version actuelle 1.2.4. Bug vidéo Windows en correction sur certains PC seulement, merci de le signaler sur Discord ou par e-mail, capture photo fonctionnelle, OBS inchangé. Plugin Stream Deck en réflexion",u:"prochainement.html"},
  {t:"Version 1.1.0 disponible",d:"Epic Games, manettes Xbox et PS5, nouvel Accueil, OBS complet, animation de lancement et page Tuto",u:"nouveautes.html#version-1-1-0"},
