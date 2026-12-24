@@ -15,7 +15,7 @@ const INDEX=[
  {t:"Rejoignez-nous",d:"Site, Instagram @neonbar_officiel, YouTube @neonbar_officiel, Discord, WhatsApp, Ko-fi et e-mail neonbar.contact@gmail.com",u:"index.html#rejoignez-nous"},
  {t:"Partenaires",d:"AXOR serveur Minecraft Curvexio partenaire",u:"partenaires.html"},
  {t:"Discord",d:"Salons annonces, aide, idées, report-bug, captures",u:"discord.html"},
- {t:"Prochainement",d:"Version actuelle 1.2.4. Bug vidéo Windows en correction sur certains PC seulement, merci de le signaler sur Discord ou par e-mail, capture photo fonctionnelle, OBS inchangé. Plugin Stream Deck en réflexion",u:"prochainement.html"},
+ {t:"Prochainement",d:"Version actuelle 1.2.5. Bug vidéo Windows en correction sur certains PC seulement, merci de le signaler sur Discord ou par e-mail, capture photo fonctionnelle, OBS inchangé. Plugin Stream Deck en réflexion",u:"prochainement.html"},
  {t:"Version 1.1.0 disponible",d:"Epic Games, manettes Xbox et PS5, nouvel Accueil, OBS complet, animation de lancement et page Tuto",u:"nouveautes.html#version-1-1-0"},
  {t:"Epic Games",d:"Disponible en 1.1.0 : compte Epic relié, profil officiel avec succès et XP, amis Epic et jeux installés détectés",u:"nouveautes.html#epic-games-1-1-0"},
  {t:"Manettes Xbox et PS5",d:"Disponible en 1.1.0 : Xbox ou PS5 DualSense USB ou Bluetooth, clavier virtuel AZERTY, navigateurs intégrés, petits bruits libres de droits, bouton Xbox ou PS",u:"nouveautes.html#manettes-1-1-0"},
@@ -27,10 +27,11 @@ const INDEX=[
  {t:"Page Tuto",d:"Disponible en 1.1.0 : cartes colorées adaptées à l’écran, boutons Xbox et PS5 présentés séparément",u:"nouveautes.html#page-tuto-1-1-0"},
  {t:"Xbox Game Bar désactivable",d:"Disponible en 1.1.0 : option réversible dans Paramètres, sans droit administrateur",u:"nouveautes.html#xbox-game-bar-1-1-0"},
  {t:"Plugin Stream Deck",d:"En réflexion : piloter NEON BAR depuis un Stream Deck",u:"prochainement.html#plugin-stream-deck"},
+ {t:"Version 1.2.5 disponible",d:"Logo de l’animation de lancement corrigé, le logo NEON BAR s’affiche de nouveau au centre au lieu d’un cercle vide",u:"nouveautes.html#version-1-2-5"},
  {t:"Version 1.2.4 disponible",d:"Bug vidéo Windows en correction, il ne semble pas toucher tous les PC, merci de le signaler sur Discord ou par e-mail, capture photo fonctionnelle, OBS inchangé",u:"nouveautes.html#version-1-2-4"},
- {t:"Bug vidéo Windows en cours",d:"En 1.2.4, l’enregistrement vidéo Windows est encore en correction, mais le bug ne semble pas toucher tous les PC ; si tu es touché, merci de le signaler sur Discord ou par e-mail ; capture photo OK, OBS inchangé",u:"capture.html#capture-amelioree"},
- {t:"Capture photo Windows",d:"NEON BAR 1.2.4 : les captures d’écran Windows continuent de fonctionner normalement",u:"nouveautes.html#capture-photo-1-2-4"},
- {t:"OBS inchangé",d:"NEON BAR 1.2.4 : le contrôle OBS depuis NEON BAR reste exactement le même",u:"nouveautes.html#obs-inchange-1-2-4"},
+ {t:"Bug vidéo Windows en cours",d:"En 1.2.5, l’enregistrement vidéo Windows est encore en correction, mais le bug ne semble pas toucher tous les PC ; si tu es touché, merci de le signaler sur Discord ou par e-mail ; capture photo OK, OBS inchangé",u:"capture.html#capture-amelioree"},
+ {t:"Capture photo Windows",d:"NEON BAR 1.2.5 : les captures d’écran Windows continuent de fonctionner normalement",u:"nouveautes.html#capture-photo-1-2-4"},
+ {t:"OBS inchangé",d:"NEON BAR 1.2.5 : le contrôle OBS depuis NEON BAR reste exactement le même",u:"nouveautes.html#obs-inchange-1-2-4"},
  {t:"Version 1.2.3 disponible",d:"Pochettes portrait entières sans bordure noire, Actualiser les pochettes, pochette manuelle Accueil, Capture photo corrigée, aide Epic",u:"nouveautes.html#version-1-2-3"},
  {t:"Actualiser les pochettes",d:"Correctif 1.2.3 : retélécharger les anciennes pochettes en vraie portrait, manuelles jamais écrasées, pochette manuelle synchronisée Accueil",u:"nouveautes.html#pochettes-1-2-3"},
  {t:"Capture photo corrigée",d:"Correctif 1.2.3 : plus de captures d’écran noires, modes compatible et secours automatiques",u:"nouveautes.html#capture-1-2-3"},
@@ -67,10 +68,10 @@ const INDEX=[
 {t:"Capture réparée",d:"Enregistrement pendant le changement de page, aperçu, voyant rouge, chronomètre, VLC, galerie",u:"capture.html#capture-amelioree"},
 {t:"OBS Studio contrôlé depuis NEON_BAR",d:"OBS complet : scènes, sources, audio, direct, enregistrement, replay, caméra virtuelle, profils, collections et aperçu en direct",u:"nouveautes.html#obs-complet-1-1-0"},
 {t:"Réouverture après mise à jour",d:"NEON_BAR se rouvre tout seul dans sa nouvelle version après une mise à jour",u:"nouveautes.html#version-1-0-5"},
- {t:"Télécharger",d:"NEON BAR v1.2.4 pour Windows, alerte Windows",u:"telecharger.html"},
+ {t:"Télécharger",d:"NEON BAR v1.2.5 pour Windows, alerte Windows",u:"telecharger.html"},
  {t:"Politique de confidentialité",d:"Aucune donnée envoyée à l'auteur, Epic, OBS, manettes, clés et sessions locales, 22 décembre 2026",u:"privacy.html"},
  {t:"Fonctionnalités",d:"Les 13 pages de NEON BAR en cartes, dont le Profil et ses badges, la page Manette, Epic, OBS complet et Tuto",u:"fonctionnalites.html"},
- {t:"Nouveautés",d:"Changements des versions 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.0, 1.0.5, 1.0.4, 1.0.3 et 1.0.2",u:"nouveautes.html"},
+ {t:"Nouveautés",d:"Changements des versions 1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.0, 1.0.5, 1.0.4, 1.0.3 et 1.0.2",u:"nouveautes.html"},
  {t:"Don",d:"Soutenir NEON BAR, don libre Ko-fi, gratuit",u:"don.html"},
  {t:"FAQ",d:"Questions fréquentes, aide, gratuit, données, comptes, mises à jour, bug",u:"faq.html"},
  {t:"Étiquettes des idées",d:"Tags du salon idées Discord, vote pouce",u:"discord.html#etiquettes-idees"},
@@ -168,7 +169,7 @@ if(vis){
  if(!liens.length)return;
  const fond=document.createElement('div');
  fond.className='popup-telechargement';fond.hidden=true;
- fond.innerHTML='<div class="popup-carte" role="dialog" aria-modal="true" aria-labelledby="popup-titre"><button class="popup-fermer" aria-label="Fermer">✕</button><span class="logo-reflet popup-logo"><img src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="64" height="64"></span><p class="eyebrow">NEON BAR 1.2.4</p><h2 id="popup-titre">Télécharger NEON BAR</h2><p>Gratuit pour Windows. Choisis ce que tu veux faire :</p><div class="popup-boutons"><a class="btn btn-telecharger popup-action" href="https://github.com/benlalegende18/benlalegende18.github.io/releases/latest/download/NEON_BAR_Setup.exe">⬇ Télécharger NEON BAR</a><a class="btn btn-violet popup-action" href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">☕ Soutenir sur Ko-fi</a><a class="btn ghost popup-action" href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">💬 Rejoindre le Discord</a></div><p class="popup-note">⚠️ Si Windows affiche une alerte à l’installation : « Informations complémentaires » puis « Exécuter quand même ». NEON BAR n’est pas encore signé, c’est normal pour un petit programme indépendant.</p></div>';
+ fond.innerHTML='<div class="popup-carte" role="dialog" aria-modal="true" aria-labelledby="popup-titre"><button class="popup-fermer" aria-label="Fermer">✕</button><span class="logo-reflet popup-logo"><img src="assets/logo-neon-bar.svg" alt="Logo NEON BAR" width="64" height="64"></span><p class="eyebrow">NEON BAR 1.2.5</p><h2 id="popup-titre">Télécharger NEON BAR</h2><p>Gratuit pour Windows. Choisis ce que tu veux faire :</p><div class="popup-boutons"><a class="btn btn-telecharger popup-action" href="https://github.com/benlalegende18/benlalegende18.github.io/releases/latest/download/NEON_BAR_Setup.exe">⬇ Télécharger NEON BAR</a><a class="btn btn-violet popup-action" href="https://ko-fi.com/neonbar" target="_blank" rel="noopener noreferrer">☕ Soutenir sur Ko-fi</a><a class="btn ghost popup-action" href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">💬 Rejoindre le Discord</a></div><p class="popup-note">⚠️ Si Windows affiche une alerte à l’installation : « Informations complémentaires » puis « Exécuter quand même ». NEON BAR n’est pas encore signé, c’est normal pour un petit programme indépendant.</p></div>';
  document.body.appendChild(fond);
  const fermer=()=>{fond.hidden=true;};
  fond.querySelector('.popup-fermer').addEventListener('click',fermer);
